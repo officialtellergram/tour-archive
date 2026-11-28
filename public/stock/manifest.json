@@ -180,8 +180,6 @@
       "measurements": {},
       "_ingested": "2026-08-02",
       "_source": "IMG_0383.JPEG",
-      "channel": "stripe",
-      "listingUrl": "https://buy.stripe.com/bJe4gycyUfa54RMgoi9k40H",
       "photos": [
         "carousel/peter-millar-club-quarter-zip-navy/01.jpg",
         "carousel/peter-millar-club-quarter-zip-navy/02.webp",
@@ -218,7 +216,8 @@
         "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
         "mode": "live",
         "minted": "2026-09-11",
-        "repriced": "2026-10-02"
+        "repriced": "2026-10-02",
+        "soldSession": "cs_live_bgbLhvy4VB2QXaRAcpH1fKXDa9rbcU1ysqcQDLAXqfaCwFelEXWCZEOWAd"
       },
       "_ebay": {
         "itemId": "377555830575",
@@ -229,8 +228,11 @@
         "seen": "2026-10-12",
         "duplicateEnded": [
           "377563031339"
-        ]
-      }
+        ],
+        "endedAt": "2026-11-28"
+      },
+      "sold": true,
+      "_saleNotified": "2026-11-28"
     },
     {
       "id": "stock-ryder-cup-print-polo",
@@ -3675,10 +3677,9 @@
         "link": "plink_1UOKq1C1bWq01lTKrbC7RXYt",
         "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
         "mode": "live",
-        "minted": "2026-10-08"
+        "minted": "2026-10-08",
+        "soldSession": "cs_live_bgbLhvy4VB2QXaRAcpH1fKXDa9rbcU1ysqcQDLAXqfaCwFelEXWCZEOWAd"
       },
-      "channel": "stripe",
-      "listingUrl": "https://buy.stripe.com/7sY3cu2Yk4vresmgoi9k41g",
       "photos": [
         "carousel/vintage-country-club-of-virginia-sweater/01.jpg",
         "carousel/vintage-country-club-of-virginia-sweater/02.jpg",
@@ -3693,10 +3694,13 @@
         "sku": "stock-vintage-country-club-of-virginia-sweater",
         "price": 35.99,
         "listedAt": "2026-10-09",
-        "pictures": "sq1"
+        "pictures": "sq1",
+        "endedAt": "2026-11-28"
       },
       "_ebayUrl": "https://www.ebay.com/itm/377555836191",
-      "sku": "TA_GS_40"
+      "sku": "TA_GS_40",
+      "sold": true,
+      "_saleNotified": "2026-11-28"
     },
     {
       "id": "stock-peter-millar-x-scotty-cameron-polo",
