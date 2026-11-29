@@ -5477,10 +5477,9 @@
         "link": "plink_1UfhvVC1bWq01lTKIMCIcpNb",
         "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
         "mode": "live",
-        "minted": "2026-11-25"
+        "minted": "2026-11-25",
+        "soldSession": "cs_live_bgqT0Fm0S5zbcQTeto2Xwmx60FcXgkWtiQdSfrqdVQfgDbJBpU6cdDYzqH"
       },
-      "channel": "stripe",
-      "listingUrl": "https://buy.stripe.com/28E14m2Yk4vr4RM2xs9k41M",
       "photos": [
         "carousel/khaki-masters-anorak/01.jpg",
         "carousel/khaki-masters-anorak/02.jpg",
@@ -5489,7 +5488,9 @@
         "carousel/khaki-masters-anorak/05.jpg"
       ],
       "_photosPulled": "2026-11-25",
-      "colorFamily": "brown"
+      "colorFamily": "brown",
+      "sold": true,
+      "_saleNotified": "2026-11-29"
     },
     {
       "id": "stock-ralph-lauren-x-scotty-cameron-polo",
