@@ -5652,10 +5652,9 @@
         "link": "plink_1UfhvWC1bWq01lTKpKKxO1cm",
         "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
         "mode": "live",
-        "minted": "2026-11-25"
+        "minted": "2026-11-25",
+        "soldSession": "cs_live_bg1tdgigM2flnzx8r7wTcxf15bKEnODCh9UWAFvDIrGGdAYMyahtcsQxJW"
       },
-      "channel": "stripe",
-      "listingUrl": "https://buy.stripe.com/00w7sK9mIe61982fke9k41P",
       "photos": [
         "carousel/vintage-taylormade-polo/01.jpg",
         "carousel/vintage-taylormade-polo/02.jpg",
@@ -5668,9 +5667,12 @@
         "sku": "TA_GS_117",
         "price": 52.99,
         "listedAt": "2026-11-28",
-        "pictures": "sq1"
+        "pictures": "sq1",
+        "endedAt": "2026-11-30"
       },
-      "_ebayUrl": "https://www.ebay.com/itm/377683030449"
+      "_ebayUrl": "https://www.ebay.com/itm/377683030449",
+      "sold": true,
+      "_saleNotified": "2026-11-30"
     },
     {
       "id": "stock-peter-millar-bob-o-link-pullover",
