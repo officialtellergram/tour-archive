@@ -1,0 +1,50 @@
+name: Daily stock ledger
+
+# Once a day, count the rack (scripts/ledger.mjs) and commit the row to
+# docs/ledger/stock.csv. The commit is authored by the shop's own GitHub
+# account, not the drift bot, so every day the shop is open shows on its
+# contribution graph (Karen, 30 Nov 2026). It touches docs/ only: nothing
+# here reaches the site, and a push made with the workflow token starts no
+# deploy.
+
+on:
+  schedule:
+    # 12:15 PM Eastern (17:15 UTC in winter, 16:15 in summer): mid-day in
+    # every US time zone, so the row and the graph agree on the date.
+    - cron: '15 17 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-ledger
+  cancel-in-progress: false
+
+jobs:
+  ledger:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Count the rack
+        run: node scripts/ledger.mjs
+
+      - name: Commit the row
+        run: |
+          if git diff --quiet -- docs/ledger/stock.csv && [ -z "$(git ls-files --others --exclude-standard docs/ledger)" ]; then
+            echo "Ledger already has today's row."
+            exit 0
+          fi
+          git config user.name "officialtellergram"
+          git config user.email "70716882+officialtellergram@users.noreply.github.com"
+          git add docs/ledger/stock.csv
+          git commit -m "Ledger: $(date -u +%Y-%m-%d) stock count" \
+                     -m "Automatic (daily-ledger.yml): live, sold and retired pieces and the live rack's ticket value, counted from public/stock/manifest.json."
+          # The drift job commits the manifest every few minutes; land on top of it.
+          git pull --rebase origin main
+          git push origin HEAD:main
