@@ -24,6 +24,10 @@ concurrency:
 jobs:
   ledger:
     runs-on: ubuntu-latest
+    env:
+      # The commit carries an Eastern timestamp, so the contribution graph
+      # files it under the shop's day (a UTC stamp after 7 PM lands tomorrow).
+      TZ: America/New_York
     steps:
       - uses: actions/checkout@v4
 
@@ -43,7 +47,8 @@ jobs:
           git config user.name "officialtellergram"
           git config user.email "70716882+officialtellergram@users.noreply.github.com"
           git add docs/ledger/stock.csv
-          git commit -m "Ledger: $(date -u +%Y-%m-%d) stock count" \
+          # The row is dated in Eastern time; the title says the same day.
+          git commit -m "Ledger: $(tail -n 1 docs/ledger/stock.csv | cut -d, -f1) stock count" \
                      -m "Automatic (daily-ledger.yml): live, sold and retired pieces and the live rack's ticket value, counted from public/stock/manifest.json."
           # The drift job commits the manifest every few minutes; land on top of it.
           git pull --rebase origin main
