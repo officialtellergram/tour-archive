@@ -1123,7 +1123,7 @@
       "garment": "sweater",
       "size": "See listing",
       "condition": "See listing",
-      "price": 124.99,
+      "price": 174.99,
       "colorway": [
         "#5A6584",
         "#3D4663",
@@ -1136,7 +1136,7 @@
       ],
       "measurements": {},
       "channel": "stripe",
-      "listingUrl": "https://buy.stripe.com/3cI00icyU4vrgAuega9k40S",
+      "listingUrl": "https://buy.stripe.com/8x27sK42od1X83Ygoi9k41U",
       "_ingested": "2026-08-20",
       "_source": "own listing photo, i.ebayimg.com",
       "photos": [
@@ -1169,12 +1169,12 @@
       "_ebayUrl": "https://www.ebay.com/itm/TaylorMade-Sweater-Navy-Size-XL-/377555832286",
       "_stripe": {
         "product": "prod_VEm5ljZSDyN8wN",
-        "price": "price_1ULsiEC1bWq01lTKeIgCGV4r",
-        "link": "plink_1ULutoC1bWq01lTKJJZcbdpQ",
+        "price": "price_1Uhh5SC1bWq01lTKyeMAZ2uw",
+        "link": "plink_1Uhh67C1bWq01lTKvRbl5ikF",
         "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
         "mode": "live",
         "minted": "2026-09-11",
-        "repriced": "2026-10-02"
+        "repriced": "2026-12-01"
       },
       "_ebay": {
         "itemId": "377555832286",
@@ -2828,7 +2828,7 @@
       "garment": "vest",
       "size": "See listing",
       "condition": "See listing",
-      "price": 144.99,
+      "price": 164.99,
       "colorway": [
         "#7C93B4",
         "#5C7396",
@@ -2841,7 +2841,7 @@
       ],
       "measurements": {},
       "channel": "stripe",
-      "listingUrl": "https://buy.stripe.com/fZu00i42o1jffwq2xs9k41b",
+      "listingUrl": "https://buy.stripe.com/aFafZgcyU8LH0Bwb3Y9k41V",
       "_ingested": "2026-09-03",
       "_source": "own listing photo, i.ebayimg.com",
       "photos": [
@@ -2879,12 +2879,12 @@
       "_ebayUrl": "https://www.ebay.com/itm/377555835428",
       "_stripe": {
         "product": "prod_VEm6dmvgIEhjRt",
-        "price": "price_1UM985C1bWq01lTKIjx18Aul",
-        "link": "plink_1UM9qeC1bWq01lTKGIWUJRUJ",
+        "price": "price_1Uhh5UC1bWq01lTK9lDpCUh5",
+        "link": "plink_1Uhh69C1bWq01lTKUNz0aqlo",
         "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
         "mode": "live",
         "minted": "2026-09-11",
-        "repriced": "2026-10-02"
+        "repriced": "2026-12-01"
       },
       "_ebay": {
         "itemId": "377555835428",
@@ -3199,7 +3199,7 @@
       "garment": "polo",
       "size": "L",
       "condition": "Pre-owned",
-      "price": 99.99,
+      "price": 144.99,
       "colorway": [
         "#C4BCA6",
         "#A39A82",
@@ -3221,14 +3221,15 @@
       ],
       "_stripe": {
         "product": "prod_VMTkXSuZxYOzqp",
-        "price": "price_1ULkmmC1bWq01lTKNqKIXagO",
-        "link": "plink_1ULkpcC1bWq01lTKsekdElfr",
+        "price": "price_1Uhh5TC1bWq01lTKk0p9dPHr",
+        "link": "plink_1Uhh6AC1bWq01lTKzIHuRvr5",
         "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
         "mode": "live",
-        "minted": "2026-10-01"
+        "minted": "2026-10-01",
+        "repriced": "2026-12-01"
       },
       "channel": "stripe",
-      "listingUrl": "https://buy.stripe.com/00wcN48iE7HDcke1to9k40C",
+      "listingUrl": "https://buy.stripe.com/4gM7sKfL64vr1FA4FA9k41W",
       "photos": [
         "carousel/vintage-taylormade-retro-logo-polo/01.jpg",
         "carousel/vintage-taylormade-retro-logo-polo/02.jpg",
