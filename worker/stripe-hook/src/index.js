@@ -48,11 +48,6 @@ const REPORT_WORKFLOW = 'sales-report.yml';
 // Cloudflare cron runs in UTC: 13:00 UTC is 09:00 in New York (08:00 in winter).
 const CRON_WEEKLY = '0 13 * * MON'; // spelled out: Cloudflare's numeric weekdays start at Sunday = 1
 const CRON_MONTHLY = '5 13 1 * *';
-// The sale window's edges (src/data/sale.js): a site rebuild five minutes
-// after it opens and after it closes, so the prerendered pages agree with
-// the live state. One-offs; delete with the sale.
-const CRON_SALE_REBUILD = new Set(['5 5 27 11 *', '5 5 1 12 *']);
-const DEPLOY_WORKFLOW = 'deploy.yml';
 const TOLERANCE_S = 300; // reject a signed payload older than five minutes (replay)
 
 /** Events that can change what the site should show. */
@@ -552,7 +547,6 @@ export default {
   async scheduled(event, env, ctx) {
     if (event.cron === CRON_WEEKLY) ctx.waitUntil(dispatch(env, 'weekly statement', REPORT_WORKFLOW, { period: 'week' }));
     else if (event.cron === CRON_MONTHLY) ctx.waitUntil(dispatch(env, 'monthly statement', REPORT_WORKFLOW, { period: 'month' }));
-    else if (CRON_SALE_REBUILD.has(event.cron)) ctx.waitUntil(dispatch(env, 'sale window rebuild', DEPLOY_WORKFLOW));
     else ctx.waitUntil(dispatchSync(env, `cron ${event.cron}`));
   },
 
