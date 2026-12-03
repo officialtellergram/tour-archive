@@ -5954,7 +5954,14 @@
         "carousel/rlx-pinehurst-polo/04.jpg",
         "carousel/rlx-pinehurst-polo/05.jpg"
       ],
-      "_photosPulled": "2026-12-03"
+      "_photosPulled": "2026-12-03",
+      "_ebay": {
+        "itemId": "377700582519",
+        "sku": "TA_GS_120",
+        "price": 40.99,
+        "listedAt": "2026-12-03"
+      },
+      "_ebayUrl": "https://www.ebay.com/itm/377700582519"
     },
     {
       "id": "stock-sunfaded-callaway-polo",
@@ -6007,7 +6014,14 @@
         "carousel/sunfaded-callaway-polo/06.jpg"
       ],
       "_photosPulled": "2026-12-03",
-      "colorFamily": "purple"
+      "colorFamily": "purple",
+      "_ebay": {
+        "itemId": "377700582576",
+        "sku": "TA_GS_121",
+        "price": 69.99,
+        "listedAt": "2026-12-03"
+      },
+      "_ebayUrl": "https://www.ebay.com/itm/377700582576"
     },
     {
       "id": "stock-the-open-x-ashworth-polo",
@@ -6060,7 +6074,14 @@
         "carousel/the-open-x-ashworth-polo/06.jpg",
         "carousel/the-open-x-ashworth-polo/07.jpg"
       ],
-      "_photosPulled": "2026-12-03"
+      "_photosPulled": "2026-12-03",
+      "_ebay": {
+        "itemId": "377700582605",
+        "sku": "TA_GS_122",
+        "price": 52.99,
+        "listedAt": "2026-12-03"
+      },
+      "_ebayUrl": "https://www.ebay.com/itm/377700582605"
     },
     {
       "id": "stock-vintage-nike-golf-crewneck",
@@ -6114,7 +6135,14 @@
         "carousel/vintage-nike-golf-crewneck/06.jpg"
       ],
       "_photosPulled": "2026-12-03",
-      "colorFamily": "purple"
+      "colorFamily": "purple",
+      "_ebay": {
+        "itemId": "377700582623",
+        "sku": "TA_GS_123",
+        "price": 174.99,
+        "listedAt": "2026-12-03"
+      },
+      "_ebayUrl": "https://www.ebay.com/itm/377700582623"
     },
     {
       "id": "stock-ralph-lauren-sun-faded-sweatshirt",
@@ -6167,7 +6195,14 @@
         "carousel/ralph-lauren-sun-faded-sweatshirt/05.jpg"
       ],
       "_photosPulled": "2026-12-03",
-      "colorFamily": "red"
+      "colorFamily": "red",
+      "_ebay": {
+        "itemId": "377700582665",
+        "sku": "TA_GS_124",
+        "price": 52.99,
+        "listedAt": "2026-12-03"
+      },
+      "_ebayUrl": "https://www.ebay.com/itm/377700582665"
     }
   ],
   "_inPerson": {
