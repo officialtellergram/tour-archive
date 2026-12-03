@@ -5904,6 +5904,270 @@
       "_photosPulled": "2026-11-25",
       "sold": true,
       "_saleNotified": "2026-11-25"
+    },
+    {
+      "id": "stock-rlx-pinehurst-polo",
+      "sku": "TA_GS_120",
+      "file": "rlx-pinehurst-polo.jpg",
+      "name": "RLX Pinehurst Polo",
+      "brand": "Ralph Lauren",
+      "year": "—",
+      "category": "Shirting",
+      "garment": "polo",
+      "size": "XXL",
+      "condition": "Pre-owned",
+      "price": 34.99,
+      "colorway": [
+        "#25324F",
+        "#1A2338",
+        "#0E1524"
+      ],
+      "colorName": "Navy",
+      "story": "Lightweight RLX featuring the emblem of Carolina's finest in a light blue and navy.",
+      "details": [
+        "Checkout completes with Stripe"
+      ],
+      "measurements": {
+        "Length": "31 in",
+        "Chest": "27 in"
+      },
+      "collection": "basic-stock",
+      "_ingested": "2026-12-03",
+      "_source": "stripe:prod_VjvC15b1BfzPzx",
+      "description": [
+        "Lightweight RLX featuring the emblem of Carolina's finest in a light blue and navy."
+      ],
+      "_stripe": {
+        "product": "prod_VjvC15b1BfzPzx",
+        "price": "price_1Uid4xC1bWq01lTKde3UwP3l",
+        "link": "plink_1UidJuC1bWq01lTK1QTSNbKU",
+        "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
+        "mode": "live",
+        "minted": "2026-12-03"
+      },
+      "channel": "stripe",
+      "listingUrl": "https://buy.stripe.com/9B600ifL6aTP1FA6NI9k41X",
+      "photos": [
+        "carousel/rlx-pinehurst-polo/01.jpg",
+        "carousel/rlx-pinehurst-polo/02.jpg",
+        "carousel/rlx-pinehurst-polo/03.jpg",
+        "carousel/rlx-pinehurst-polo/04.jpg",
+        "carousel/rlx-pinehurst-polo/05.jpg"
+      ],
+      "_photosPulled": "2026-12-03"
+    },
+    {
+      "id": "stock-sunfaded-callaway-polo",
+      "sku": "TA_GS_121",
+      "file": "sunfaded-callaway-polo.jpg",
+      "name": "Sunfaded Callaway Polo",
+      "brand": "Callaway",
+      "year": "—",
+      "category": "Shirting",
+      "garment": "polo",
+      "size": "M",
+      "condition": "Pre-owned",
+      "price": 59.99,
+      "colorway": [
+        "#C4BCA6",
+        "#A39A82",
+        "#5E594A"
+      ],
+      "colorName": "Undyed",
+      "story": "Purple Tie-Dye Callaway polo on a Bobby Jones tag. This polo was dyed and faded in the sun for weeks by the Tour Archive team.",
+      "details": [
+        "Checkout completes with Stripe"
+      ],
+      "measurements": {
+        "Length": "29 in",
+        "Chest": "21 in"
+      },
+      "collection": "basic-stock",
+      "_ingested": "2026-12-03",
+      "_source": "stripe:prod_Vjv94Xuh3DKY6r",
+      "description": [
+        "Purple Tie-Dye Callaway polo on a Bobby Jones tag. This polo was dyed and faded in the sun for weeks by the Tour Archive team."
+      ],
+      "_stripe": {
+        "product": "prod_Vjv94Xuh3DKY6r",
+        "price": "price_1Uid4uC1bWq01lTKwlq1n0Jg",
+        "link": "plink_1UidJuC1bWq01lTKosnz3eZj",
+        "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
+        "mode": "live",
+        "minted": "2026-12-03"
+      },
+      "channel": "stripe",
+      "listingUrl": "https://buy.stripe.com/7sYbJ01Ug7HD2JE8VQ9k41Y",
+      "photos": [
+        "carousel/sunfaded-callaway-polo/01.jpg",
+        "carousel/sunfaded-callaway-polo/02.jpg",
+        "carousel/sunfaded-callaway-polo/03.jpg",
+        "carousel/sunfaded-callaway-polo/04.jpg",
+        "carousel/sunfaded-callaway-polo/05.jpg",
+        "carousel/sunfaded-callaway-polo/06.jpg"
+      ],
+      "_photosPulled": "2026-12-03",
+      "colorFamily": "purple"
+    },
+    {
+      "id": "stock-the-open-x-ashworth-polo",
+      "sku": "TA_GS_122",
+      "file": "the-open-x-ashworth-polo.jpg",
+      "name": "The Open x Ashworth Polo",
+      "brand": "Ashworth",
+      "year": "—",
+      "category": "Shirting",
+      "garment": "polo",
+      "size": "XL",
+      "condition": "Pre-owned",
+      "price": 44.99,
+      "colorway": [
+        "#C4BCA6",
+        "#A39A82",
+        "#5E594A"
+      ],
+      "colorName": "Undyed",
+      "story": "Nicely sunfaded polo from the 2001 Open Championship at Royal Lytham. This polo features embroidery on the left chest and both sleeves. This was dyed and faded in the sun for weeks by the Tour Archive team.",
+      "details": [
+        "Checkout completes with Stripe"
+      ],
+      "measurements": {
+        "Length": "30 in",
+        "Chest": "24 in"
+      },
+      "collection": "basic-stock",
+      "_ingested": "2026-12-03",
+      "_source": "stripe:prod_Vjv2bS1GJyb9Dl",
+      "description": [
+        "Nicely sunfaded polo from the 2001 Open Championship at Royal Lytham. This polo features embroidery on the left chest and both sleeves. This was dyed and faded in the sun for weeks by the Tour Archive team."
+      ],
+      "_stripe": {
+        "product": "prod_Vjv2bS1GJyb9Dl",
+        "price": "price_1Uid4sC1bWq01lTKjLo7Eswe",
+        "link": "plink_1UidJvC1bWq01lTKnSsdqh7Z",
+        "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
+        "mode": "live",
+        "minted": "2026-12-03"
+      },
+      "channel": "stripe",
+      "listingUrl": "https://buy.stripe.com/8x25kC1Uge611FAgoi9k41Z",
+      "photos": [
+        "carousel/the-open-x-ashworth-polo/01.jpg",
+        "carousel/the-open-x-ashworth-polo/02.jpg",
+        "carousel/the-open-x-ashworth-polo/03.jpg",
+        "carousel/the-open-x-ashworth-polo/04.jpg",
+        "carousel/the-open-x-ashworth-polo/05.jpg",
+        "carousel/the-open-x-ashworth-polo/06.jpg",
+        "carousel/the-open-x-ashworth-polo/07.jpg"
+      ],
+      "_photosPulled": "2026-12-03"
+    },
+    {
+      "id": "stock-vintage-nike-golf-crewneck",
+      "sku": "TA_GS_123",
+      "file": "vintage-nike-golf-crewneck.jpg",
+      "name": "Vintage Nike Golf Crewneck",
+      "brand": "Nike",
+      "year": "—",
+      "category": "Knitwear",
+      "garment": "sweater",
+      "size": "XL",
+      "condition": "Pre-owned",
+      "price": 149.99,
+      "colorway": [
+        "#9AA3A0",
+        "#767E77",
+        "#3F4643"
+      ],
+      "colorName": "Fog Grey",
+      "story": "A beautiful sun-faded orchid on this 1990s Nike piece. Thick embroidery, two tone collar, and the iconic grey tag. You won't find this anywhere else on the internet.",
+      "details": [
+        "Checkout completes with Stripe"
+      ],
+      "measurements": {
+        "Length": "30 in",
+        "Chest": "25 in",
+        "Sleeves": "27 in"
+      },
+      "collection": "basic-stock",
+      "_ingested": "2026-12-03",
+      "_source": "stripe:prod_Vjuwqs9NLUZRkU",
+      "description": [
+        "A beautiful sun-faded orchid on this 1990s Nike piece. Thick embroidery, two tone collar, and the iconic grey tag. You won't find this anywhere else on the internet."
+      ],
+      "_stripe": {
+        "product": "prod_Vjuwqs9NLUZRkU",
+        "price": "price_1Uid4mC1bWq01lTKZ4Zz1Rg2",
+        "link": "plink_1UidJvC1bWq01lTKG9SgKfuA",
+        "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
+        "mode": "live",
+        "minted": "2026-12-03"
+      },
+      "channel": "stripe",
+      "listingUrl": "https://buy.stripe.com/9B600i42o6Dzcke0pk9k420",
+      "photos": [
+        "carousel/vintage-nike-golf-crewneck/01.jpg",
+        "carousel/vintage-nike-golf-crewneck/02.jpg",
+        "carousel/vintage-nike-golf-crewneck/03.jpg",
+        "carousel/vintage-nike-golf-crewneck/04.jpg",
+        "carousel/vintage-nike-golf-crewneck/05.jpg",
+        "carousel/vintage-nike-golf-crewneck/06.jpg"
+      ],
+      "_photosPulled": "2026-12-03",
+      "colorFamily": "purple"
+    },
+    {
+      "id": "stock-ralph-lauren-sun-faded-sweatshirt",
+      "sku": "TA_GS_124",
+      "file": "ralph-lauren-sun-faded-sweatshirt.jpg",
+      "name": "Ralph Lauren Sun-faded Sweatshirt",
+      "brand": "Ralph Lauren",
+      "year": "—",
+      "category": "Shirting",
+      "garment": "sweater",
+      "size": "XXL",
+      "condition": "Pre-owned",
+      "price": 44.99,
+      "colorway": [
+        "#C4BCA6",
+        "#A39A82",
+        "#5E594A"
+      ],
+      "colorName": "Undyed",
+      "story": "Nicely sun-faded Polo piece with a heavy cotton construction and ribbed collar. Great for a baggy semi-formal fit.",
+      "details": [
+        "Checkout completes with Stripe"
+      ],
+      "measurements": {
+        "Length": "29 in",
+        "Chest": "29 in",
+        "Sleeves": "29 in"
+      },
+      "collection": "basic-stock",
+      "_ingested": "2026-12-03",
+      "_source": "stripe:prod_Vjue8XMkYkSVzo",
+      "description": [
+        "Nicely sun-faded Polo piece with a heavy cotton construction and ribbed collar. Great for a baggy semi-formal fit."
+      ],
+      "_stripe": {
+        "product": "prod_Vjue8XMkYkSVzo",
+        "price": "price_1Uid3xC1bWq01lTKaR2t0gNR",
+        "link": "plink_1UidJvC1bWq01lTK5igei484",
+        "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
+        "mode": "live",
+        "minted": "2026-12-03"
+      },
+      "channel": "stripe",
+      "listingUrl": "https://buy.stripe.com/4gM00i2YkaTP4RM3Bw9k421",
+      "photos": [
+        "carousel/ralph-lauren-sun-faded-sweatshirt/01.jpg",
+        "carousel/ralph-lauren-sun-faded-sweatshirt/02.jpg",
+        "carousel/ralph-lauren-sun-faded-sweatshirt/03.jpg",
+        "carousel/ralph-lauren-sun-faded-sweatshirt/04.jpg",
+        "carousel/ralph-lauren-sun-faded-sweatshirt/05.jpg"
+      ],
+      "_photosPulled": "2026-12-03",
+      "colorFamily": "red"
     }
   ],
   "_inPerson": {

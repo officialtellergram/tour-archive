@@ -259,6 +259,11 @@
     "swatch": "#ced1d6",
     "share": 0.59
   },
+  "ralph-lauren-sun-faded-sweatshirt.jpg": {
+    "family": "purple",
+    "swatch": "#b23b6e",
+    "share": 0.98
+  },
   "ralph-lauren-x-scotty-cameron-polo.jpg": {
     "family": "green",
     "swatch": "#70b07c",
@@ -268,6 +273,11 @@
     "family": "navy",
     "swatch": "#394d83",
     "share": 0.83
+  },
+  "rlx-pinehurst-polo.jpg": {
+    "family": "navy",
+    "swatch": "#768196",
+    "share": 0.38
   },
   "ryder-cup-print-polo.jpg": {
     "family": "grey",
@@ -314,6 +324,11 @@
     "swatch": "#a73e4d",
     "share": 0.9
   },
+  "sunfaded-callaway-polo.jpg": {
+    "family": "navy",
+    "swatch": "#696aab",
+    "share": 0.92
+  },
   "tartan-callaway-jacket.jpg": {
     "family": "black",
     "swatch": "#0c0e16",
@@ -348,6 +363,11 @@
     "family": "navy",
     "swatch": "#263861",
     "share": 0.77
+  },
+  "the-open-x-ashworth-polo.jpg": {
+    "family": "navy",
+    "swatch": "#92abc2",
+    "share": 0.63
   },
   "tiger-woods-presidents-cup-polo.jpg": {
     "family": "navy",
@@ -408,6 +428,11 @@
     "family": "grey",
     "swatch": "#707573",
     "share": 0.26
+  },
+  "vintage-nike-golf-crewneck.jpg": {
+    "family": "navy",
+    "swatch": "#6b6dbe",
+    "share": 0.96
   },
   "vintage-patterned-haggar-polo.jpg": {
     "family": "red",
