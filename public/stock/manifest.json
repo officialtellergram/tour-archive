@@ -6125,10 +6125,9 @@
         "link": "plink_1UidJvC1bWq01lTKG9SgKfuA",
         "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
         "mode": "live",
-        "minted": "2026-12-03"
+        "minted": "2026-12-03",
+        "soldSession": "cs_live_bgpis47XklaxutckkauAUVNMWjIBn3gjt68uZOXz80SOYZDw89QOWpq9z0"
       },
-      "channel": "stripe",
-      "listingUrl": "https://buy.stripe.com/9B600i42o6Dzcke0pk9k420",
       "photos": [
         "carousel/vintage-nike-golf-crewneck/01.jpg",
         "carousel/vintage-nike-golf-crewneck/02.jpg",
@@ -6144,9 +6143,12 @@
         "sku": "TA_GS_123",
         "price": 174.99,
         "listedAt": "2026-12-03",
-        "pictures": "sq1"
+        "pictures": "sq1",
+        "endedAt": "2026-12-03"
       },
-      "_ebayUrl": "https://www.ebay.com/itm/377700582623"
+      "_ebayUrl": "https://www.ebay.com/itm/377700582623",
+      "sold": true,
+      "_saleNotified": "2026-12-03"
     },
     {
       "id": "stock-ralph-lauren-sun-faded-sweatshirt",
