@@ -53,6 +53,43 @@ export const basicStockCollection = {
 
 export const collections = [
   {
+    /* COURSE HIGHLIGHT No. 01 — the first themed drop with no championship
+       behind it. The record is the whole theme: the landing reads heroLines
+       / heroLine / place / palette from here while the window in events.js
+       is open. Pieces land under it with
+       `node scripts/stripe-drain.mjs --collection=kiawah-island --write`.
+       Chal owns the essay. Facts verified against kiawahresort.com and the
+       PGA of America record, 8 Dec 2026. */
+    id: 'kiawah-island',
+    drop: 'Highlight No. 01',
+    name: 'Kiawah Island',
+    heroLines: ['Kiawah', 'Island'],
+    heroSub: 'The Ocean Course',
+    place: 'Kiawah Island, South Carolina',
+    years: '1991 — 2021',
+    status: 'live',
+    statusLabel: 'Now open',
+    releaseNote: 'Open two weeks',
+    heroLine: 'Pete Dye’s course on the Atlantic edge — the War on the Shore, two PGA Championships, and the knitwear that came home from it.',
+    summary:
+      'Club crests, Ryder Cup knits and Ocean Course polos from Kiawah Island — the 1991 War on the Shore and the PGA Championships of 2012 and 2021. One of each.',
+    // Sea oats, the Atlantic at dusk, marsh grass.
+    palette: ['#C9B98A', '#5B7A8C', '#4F6B4A'],
+    accent: '#5B7A8C',
+    essay: [],
+    facts: [
+      { k: 'Course', v: 'The Ocean Course, Pete Dye, opened 1991' },
+      { k: 'Ryder Cup', v: '1991 — “the War on the Shore”' },
+      { k: 'PGA Championship', v: '2012 (Rory McIlroy) · 2021 (Phil Mickelson)' },
+      { k: 'Setting', v: 'Ten miles of Atlantic shoreline, every hole in sight of the sea' },
+    ],
+    sources: [
+      { label: 'Kiawah Island Golf Resort — The Ocean Course', url: 'https://kiawahresort.com/golf/the-ocean-course/' },
+      { label: 'Wikipedia — Ocean Course at Kiawah Island', url: 'https://en.wikipedia.org/wiki/Ocean_Course_at_Kiawah_Island' },
+      { label: 'PGA of America — 2021 PGA Championship', url: 'https://www.pga.com/events/pgachampionship' },
+    ],
+  },
+  {
     id: 'presidents-cup-2026',
     drop: 'Drop No. 02',
     name: 'The Presidents Cup Collection',

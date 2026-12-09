@@ -24,7 +24,7 @@ import {
   eras,
   eraOf,
 } from './collections.js';
-import { featuredEvent, eventPhase, daysUntil, dateRange } from './events.js';
+import { featuredEvent, eventPhase, daysUntil, dateRange, isHighlight } from './events.js';
 
 /**
  * Where stock comes from, in order of preference:
@@ -137,10 +137,18 @@ export const status = () => ({
 export const items = () => state.items;
 export const collections = () => state.collections;
 
-/** The collections the launch chrome and index surface. Order is editorial: the drop leads. */
+/** The collections the launch chrome and index surface. Order is editorial: the drop leads.
+    An open course highlight joins the front of the list for its window (and
+    stays while its last pieces sell, like any drop) — before it opens it is
+    nowhere in the chrome, so adding its record changes nothing visible. */
 const LAUNCH_IDS = ['presidents-cup-2026', 'tour-championship-2026', BASIC_STOCK];
-export const launchCollections = () =>
-  LAUNCH_IDS.map((id) => state.collections.find((c) => c.id === id)).filter(Boolean);
+export const launchCollections = () => {
+  const fixed = LAUNCH_IDS.map((id) => state.collections.find((c) => c.id === id)).filter(Boolean);
+  const ev = featuredEvent();
+  const highlight =
+    ev && isHighlight(ev) && ev.phase !== 'upcoming' ? state.collections.find((c) => c.id === ev.collection) : null;
+  return highlight ? [highlight, ...fixed.filter((c) => c.id !== highlight.id)] : fixed;
+};
 
 export const getCollection = (id) => state.collections.find((c) => c.id === id) || null;
 export const getItem = (id) => state.items.find((i) => i.id === id) || null;
@@ -163,7 +171,7 @@ export const itemStatus = (item) =>
 export const categories = () => [...new Set(state.items.map((i) => i.category))].sort();
 
 export { BRAND, journal, getJournal, eras, eraOf, BASIC_STOCK, basicStockCollection };
-export { featuredEvent, eventPhase, daysUntil, dateRange };
+export { featuredEvent, eventPhase, daysUntil, dateRange, isHighlight };
 
 /** The collection record backing the currently featured event. */
 export function featuredCollection(now = Date.now()) {

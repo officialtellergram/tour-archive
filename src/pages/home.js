@@ -10,6 +10,7 @@ import {
   dateRange,
   soldLast,
   newestFirst,
+  isHighlight,
 } from '../data/store.js';
 import { productCard, collectionTile, marquee, sectionHead, sizeAttrs, mediaURL, money, escapeHtml } from '../components/ui.js';
 import { saleOn } from '../data/sale.js';
@@ -40,6 +41,19 @@ export function platePieces(stock) {
 
 /** Phase-aware status line for the featured event. */
 function eventStatus(event) {
+  if (isHighlight(event)) {
+    // A course highlight: nothing is played, the window simply opens and
+    // shuts. Never "tournament week".
+    switch (event.phase) {
+      case 'live':
+      case 'closing':
+        return { chip: 'Now open', line: 'The course file is open — one of each, while it lasts.' };
+      case 'featured':
+        return { chip: 'Still open', line: 'The highlight has run; what remains stays one of one.' };
+      default:
+        return { chip: 'Highlight closed', line: 'The highlight has run. What remains of it is still one of one.' };
+    }
+  }
   switch (event.phase) {
     case 'live':
       return { chip: 'Now open', line: 'Tournament week. The drop is open — one of each, while it lasts.' };
@@ -81,6 +95,13 @@ export function home() {
      in the weeks it stays featured (Karen, 18 Nov 2026: new pieces before the
      most recent collection). */
   const dropFirst = !!ev && (ev.phase === 'live' || ev.phase === 'closing');
+
+  /* THEME. A course highlight in its window takes the plate: the rotation is
+     its pieces (the whole shop only when it has fewer than two shots), the
+     course name sits where the house words sit, the caption and the first
+     link belong to it. Off the window `theme` is null and the plate is the
+     off-season hero, untouched. */
+  const theme = ev && coll && isHighlight(ev) && ev.phase !== 'past' && ev.phase !== 'upcoming' ? coll : null;
 
   /*
    * OFF SEASON. featuredEvent() never returns null — it falls back to the
@@ -157,9 +178,10 @@ export function home() {
   </section>`
       : '';
 
-  const plates = platePieces(stock);
+  const themePlates = theme ? platePieces(drop) : [];
+  const plates = themePlates.length >= 2 ? themePlates : platePieces(stock);
   const caption = (it) => `
-        <span class="eyebrow plate-cap-eyebrow">Now in the archive</span>
+        <span class="eyebrow plate-cap-eyebrow">${theme ? `${escapeHtml(theme.drop)} · ${escapeHtml(theme.name)}` : 'Now in the archive'}</span>
         <span class="plate-cap-name" data-plate-name>${escapeHtml(it.name)}</span>
         <span class="plate-cap-meta"><span data-plate-brand>${escapeHtml(it.brand || 'Unattributed')}</span><b data-plate-price>${money(it.price)}</b></span>
         <span class="plate-cap-view">View the piece</span>`;
@@ -186,26 +208,71 @@ export function home() {
   const sale = saleOn();
   const heroShop = sale
     ? { href: '/archive?filter=sale', label: 'Shop the holiday sale' }
+    : theme
+    ? { href: `/collections/${theme.id}`, label: 'Shop the highlight' }
     : { href: '/archive', label: 'Shop the archive' };
+  const heroSecond = theme ? { href: '/archive', label: 'The whole archive' } : { href: '/sell', label: 'Sell to us' };
+  const mark = (cls = '') => `
+        <span class="plate-mark${cls ? ` ${cls}` : ''}" data-plate-mark role="img" aria-label="Tour Archive signature">
+          <video class="plate-mark-webm" data-plate-webm muted playsinline preload="none" src="${BASE_URL}brand/intro-mark.webm?v=1"></video>
+          <img class="plate-mark-still" src="${BASE_URL}brand/logo-parchment.png?v=1" alt=""${sizeAttrs('brand/logo-parchment.png')} decoding="async" />
+        </span>`;
+  /* The themed lockup: the course name is the headline, set in the display
+     face on two lines (the second italic), the signature small beneath it —
+     the Presidents Cup shape, in type until the title art exists. Title art
+     on the record (`heroImage`) replaces the two lines when it does. */
+  /* MOCKUP SWITCH (8 Dec 2026, temporary): ?hero=a|b|c in the browser, or
+     TA_HERO_VARIANT at prerender, picks a lockup shape for Karen to compare.
+     Removed once one is chosen. */
+  const variant =
+    (typeof process !== 'undefined' && process.env && process.env.TA_HERO_VARIANT) ||
+    (typeof location !== 'undefined' && new URLSearchParams(location.search).get('hero')) ||
+    'a';
+  const titleLines = `<span class="plate-title" data-hero-cta><span>${escapeHtml(theme?.heroLines?.[0] || theme?.name || '')}</span><i>${escapeHtml(theme?.heroLines?.[1] || '')}</i></span>`;
+  const titleArt = theme?.heroImage
+    ? `<img class="plate-title-art" src="${BASE_URL}${theme.heroImage}" alt="${escapeHtml(theme.heroImageAlt || theme.name)}"${sizeAttrs(theme.heroImage.split('?')[0])} decoding="async" data-hero-cta />`
+    : titleLines;
+  const lockup = !theme
+    ? `
+      <h1 class="plate-lockup">
+        <span class="plate-word" data-hero-cta>Tour</span>
+        ${mark()}
+        <span class="plate-word" data-hero-cta>Archive</span>
+      </h1>`
+    : variant === 'b'
+    ? `
+      <h1 class="plate-lockup">
+        <span class="plate-word" data-hero-cta>Tour</span>
+        ${mark()}
+        <span class="plate-word" data-hero-cta>Archive</span>
+      </h1>
+      <p class="eyebrow plate-eyebrow" data-hero-cta>${escapeHtml(theme.drop)}</p>
+      <span class="plate-title plate-title--line" data-hero-cta><i>${escapeHtml(theme.name)}</i></span>`
+    : variant === 'c'
+    ? `
+      ${mark('plate-mark--sm')}
+      <p class="eyebrow plate-eyebrow" data-hero-cta>${escapeHtml(theme.drop)} · ${escapeHtml(theme.place)}</p>
+      <h1 class="plate-lockup plate-lockup--theme">${titleArt}</h1>
+      <p class="plate-lede" data-hero-cta>${escapeHtml(theme.heroLine)}</p>`
+    : `
+      <p class="eyebrow plate-eyebrow" data-hero-cta>${escapeHtml(theme.drop)} · ${escapeHtml(theme.place)}</p>
+      <h1 class="plate-lockup plate-lockup--theme">
+        ${titleArt}
+        ${theme.heroSub ? `<span class="plate-sub" data-hero-cta>${escapeHtml(theme.heroSub)}</span>` : ''}
+        ${mark('plate-mark--sm')}
+      </h1>`;
   return `
-  <section class="hero hero--plate" data-hero data-plate>
+  <section class="hero hero--plate${theme ? ` hero--theme hero--theme-${variant}` : ''}" data-hero data-plate${theme ? ` data-theme="${theme.id}"` : ''}>
     ${sale ? marquee(tickerWords(), 'marquee--sale marquee--top') : ''}
     <div class="hero-bg" data-hero-backdrop>
       ${plates.map(slide).join('')}
     </div>
     <div class="plate-grain" aria-hidden="true"></div>
     <div class="wrap hero-inner plate-lock">
-      <h1 class="plate-lockup">
-        <span class="plate-word" data-hero-cta>Tour</span>
-        <span class="plate-mark" data-plate-mark role="img" aria-label="Tour Archive signature">
-          <video class="plate-mark-webm" data-plate-webm muted playsinline preload="none" src="${BASE_URL}brand/intro-mark.webm?v=1"></video>
-          <img class="plate-mark-still" src="${BASE_URL}brand/logo-parchment.png?v=1" alt=""${sizeAttrs('brand/logo-parchment.png')} decoding="async" />
-        </span>
-        <span class="plate-word" data-hero-cta>Archive</span>
-      </h1>
+      ${lockup}
       <div class="plate-cta" data-hero-cta>
         <a href="${heroShop.href}">${heroShop.label}</a>
-        <a href="/sell">Sell to us</a>
+        <a href="${heroSecond.href}">${heroSecond.label}</a>
       </div>
     </div>
     ${
@@ -259,7 +326,9 @@ export function home() {
       })}
       <p class="lede" data-reveal style="margin-bottom:clamp(2rem,4vw,3rem)">
         ${
-          eventLed
+          eventLed && isHighlight(ev)
+            ? `Every drop begins as a file — the championship, the course, the wardrobe that belongs to it. ${coll.drop} is a course file: ${coll.place}, open ${dateRange(ev)}, one of one.`
+            : eventLed
             ? `Every drop begins as a file — the championship, the course, the wardrobe that belongs to it. ${coll.drop} is open: ${coll.place}, tournament week, one of one.`
             : 'Every drop begins as a file — the championship, the course, the wardrobe that belongs to it. The last drop is played out; the next files are being assembled course by course.'
         }
@@ -298,7 +367,9 @@ export function home() {
           <li style="border-color:rgba(244,240,230,.2)">
             <div><h3 style="color:var(--parchment)">${eventLed ? `${coll.drop}: ${coll.place}` : 'Filed by championship'}</h3>
             <p style="color:rgba(244,240,230,.62)">${
-              eventLed
+              eventLed && isHighlight(ev)
+                ? `${coll.drop} is a course file — ${ev.venue}, ${ev.city}. Open ${dateRange(ev)}, one of each.`
+                : eventLed
                 ? `${coll.drop} opens with ${ev.title} — ${ev.venue}, ${dateRange(ev)}.`
                 : 'Between championships the archive keeps listing — course by course, as the pieces surface. Every past drop stays on the shelf until its last piece is claimed.'
             }</p></div>
