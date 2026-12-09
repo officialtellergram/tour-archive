@@ -964,6 +964,120 @@ h3.display {
   opacity: 1;
   transform: none;
 }
+/* THEMED PLATE — a course highlight in its window (home.js `theme`). The
+   course name is the headline in the display face, the second line italic
+   in brass, the signature small beneath: the Presidents Cup shape, in type
+   until the title art exists (`heroImage` on the record swaps it in). */
+.plate-eyebrow {
+  margin: 0;
+  color: var(--parchment);
+  opacity: 0.72;
+  font-size: 11px;
+  letter-spacing: 0.3em;
+  text-indent: 0.3em;
+  text-transform: uppercase;
+  text-align: center;
+  /* must wrap: a nowrap eyebrow is the lockup's min-content width and
+     pushes the whole lock past a phone's edge */
+  white-space: normal;
+  max-width: 88vw;
+  line-height: 1.6;
+}
+/* variant b: the house lockup stays, the highlight is one italic line under it */
+.hero--theme-b .plate-lock {
+  gap: clamp(10px, 2vh, 20px);
+  padding-bottom: 16vh;
+}
+.hero--theme-b .plate-mark {
+  width: min(22vh, 170px);
+}
+.plate-title--line {
+  font-size: clamp(30px, 4.2vw, 56px);
+}
+.plate-title--line i {
+  color: var(--parchment);
+}
+/* variant c: editorial — everything ranged left, the lede set in italic */
+.hero--theme-c .plate-lock {
+  justify-items: start;
+  text-align: left;
+  gap: clamp(10px, 1.6vh, 16px);
+  padding: 0 var(--gutter) 26vh;
+}
+.hero--theme-c .plate-eyebrow,
+.hero--theme-c .plate-title {
+  text-align: left;
+  justify-items: start;
+  text-indent: 0;
+}
+.hero--theme-c .plate-title {
+  font-size: clamp(52px, 8.5vw, 130px);
+}
+.hero--theme-c .plate-cta {
+  justify-content: flex-start;
+}
+.hero--theme-c .plate-mark.plate-mark--sm {
+  width: 72px;
+  margin: 0 0 1vh;
+}
+.plate-lede {
+  margin: 0;
+  font-family: var(--display);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(17px, 1.5vw, 22px);
+  line-height: 1.35;
+  color: var(--parchment);
+  opacity: 0.86;
+  max-width: 40ch;
+}
+.plate-lockup--theme {
+  display: grid;
+  justify-items: center;
+  gap: clamp(10px, 1.6vh, 18px);
+  margin: 0;
+}
+.plate-title {
+  display: grid;
+  justify-items: center;
+  font-family: var(--display);
+  font-weight: 400;
+  font-size: clamp(54px, 9vw, 128px);
+  line-height: 0.92;
+  letter-spacing: -0.01em;
+  color: var(--parchment);
+  text-align: center;
+}
+.plate-title i {
+  font-style: italic;
+  color: var(--brass-soft);
+}
+.plate-sub {
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: 0.32em;
+  text-indent: 0.32em;
+  text-transform: uppercase;
+  color: var(--parchment);
+  opacity: 0.8;
+}
+.plate-mark.plate-mark--sm {
+  width: min(14vh, 112px);
+  margin-top: clamp(4px, 1vh, 12px);
+}
+.plate-title-art {
+  display: block;
+  width: min(90vw, 720px);
+  height: auto;
+}
+@media (max-width: 760px) {
+  .plate-title {
+    font-size: clamp(48px, 16vw, 72px);
+  }
+  .plate-mark.plate-mark--sm {
+    width: 84px;
+  }
+}
 .plate-cta {
   display: flex;
   gap: 2.4rem;
