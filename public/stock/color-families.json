@@ -164,6 +164,11 @@
     "swatch": "#323873",
     "share": 0.83
   },
+  "peter-millar-cc-of-virginia-polo.jpg": {
+    "family": "navy",
+    "swatch": "#6375a5",
+    "share": 0.94
+  },
   "peter-millar-club-quarter-zip-navy.jpg": {
     "family": "black",
     "swatch": "#0e1321",
@@ -258,6 +263,11 @@
     "family": "cream",
     "swatch": "#ced1d6",
     "share": 0.59
+  },
+  "ralph-lauren-ryder-cup-polo.jpg": {
+    "family": "cream",
+    "swatch": "#cfd0d8",
+    "share": 0.46
   },
   "ralph-lauren-sun-faded-sweatshirt.jpg": {
     "family": "purple",
@@ -389,6 +399,11 @@
     "swatch": "#1c3e8d",
     "share": 0.75
   },
+  "vintage-callaway-tartan-top.jpg": {
+    "family": "black",
+    "swatch": "#0f0f1f",
+    "share": 0.46
+  },
   "vintage-country-club-of-virginia-sweater.jpg": {
     "family": "navy",
     "swatch": "#323a5b",
@@ -449,6 +464,11 @@
     "swatch": "#8a5b74",
     "share": 0.84
   },
+  "vintage-taylormade-fleece-sweatshirt.jpg": {
+    "family": "navy",
+    "swatch": "#4c4667",
+    "share": 0.77
+  },
   "vintage-taylormade-polo.jpg": {
     "family": "navy",
     "swatch": "#41405c",
@@ -462,6 +482,11 @@
   "vintage-titleist-logo-sweater.jpg": {
     "family": "navy",
     "swatch": "#222a47",
+    "share": 0.64
+  },
+  "vintage-titleist-logo-tee.jpg": {
+    "family": "black",
+    "swatch": "#101422",
     "share": 0.64
   },
   "vintage-tpc-windbreaker.jpg": {

@@ -6210,6 +6210,263 @@
         "pictures": "sq1"
       },
       "_ebayUrl": "https://www.ebay.com/itm/377700582665"
+    },
+    {
+      "id": "stock-vintage-callaway-tartan-top",
+      "sku": "TA_GS_125",
+      "file": "vintage-callaway-tartan-top.jpg",
+      "name": "Vintage Callaway Tartan Top",
+      "brand": "Callaway",
+      "year": "—",
+      "category": "Knitwear",
+      "garment": "windshirt",
+      "size": "L",
+      "condition": "Pre-owned",
+      "price": 74.99,
+      "colorway": [
+        "#C4BCA6",
+        "#A39A82",
+        "#5E594A"
+      ],
+      "colorName": "Undyed",
+      "story": "Overbranded Callaway piece with cotton Tartan print on the collar. Made in Scotland with golf heritage in mind.",
+      "details": [
+        "Checkout completes with Stripe"
+      ],
+      "measurements": {
+        "Length": "28 in",
+        "Chest": "25 in",
+        "Sleeves": "25 in"
+      },
+      "collection": "basic-stock",
+      "_ingested": "2026-12-10",
+      "_source": "stripe:prod_VmB6ruxQky5mAp",
+      "description": [
+        "Overbranded Callaway piece with cotton Tartan print on the collar. Made in Scotland with golf heritage in mind."
+      ],
+      "_stripe": {
+        "product": "prod_VmB6ruxQky5mAp",
+        "price": "price_1UlAGeC1bWq01lTKw8TLxPlY",
+        "link": "plink_1UlAJHC1bWq01lTK44z5gsyu",
+        "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
+        "mode": "live",
+        "minted": "2026-12-10"
+      },
+      "channel": "stripe",
+      "listingUrl": "https://buy.stripe.com/3cI4gycyU2njckefke9k422",
+      "colorFamily": "black",
+      "photos": [
+        "carousel/vintage-callaway-tartan-top/01.jpg",
+        "carousel/vintage-callaway-tartan-top/02.jpg",
+        "carousel/vintage-callaway-tartan-top/03.jpg",
+        "carousel/vintage-callaway-tartan-top/04.jpg",
+        "carousel/vintage-callaway-tartan-top/05.jpg",
+        "carousel/vintage-callaway-tartan-top/06.jpg"
+      ],
+      "_photosPulled": "2026-12-10"
+    },
+    {
+      "id": "stock-vintage-taylormade-fleece-sweatshirt",
+      "sku": "TA_GS_126",
+      "file": "vintage-taylormade-fleece-sweatshirt.jpg",
+      "name": "Vintage Taylormade Fleece Sweatshirt",
+      "brand": "TaylorMade",
+      "year": "—",
+      "category": "Knitwear",
+      "garment": "sweater",
+      "size": "L",
+      "condition": "Pre-owned",
+      "price": 124.99,
+      "colorway": [
+        "#C4BCA6",
+        "#A39A82",
+        "#5E594A"
+      ],
+      "colorName": "Undyed",
+      "story": "Heavy vintage fleece from the iconic Golf label. Perfect for chilly rounds this winter. Small flaw underneath logo pictured.",
+      "details": [
+        "Checkout completes with Stripe"
+      ],
+      "measurements": {
+        "Length": "29 in",
+        "Chest": "26 in",
+        "Sleeves": "25 in"
+      },
+      "collection": "basic-stock",
+      "_ingested": "2026-12-10",
+      "_source": "stripe:prod_VmB1p2JCjEdXrS",
+      "description": [
+        "Heavy vintage fleece from the iconic Golf label. Perfect for chilly rounds this winter. Small flaw underneath logo pictured."
+      ],
+      "_stripe": {
+        "product": "prod_VmB1p2JCjEdXrS",
+        "price": "price_1UlAGbC1bWq01lTKFT7N3MLz",
+        "link": "plink_1UlAJHC1bWq01lTK0snbFoB0",
+        "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
+        "mode": "live",
+        "minted": "2026-12-10"
+      },
+      "channel": "stripe",
+      "listingUrl": "https://buy.stripe.com/6oU6oGgPa9PLgAu5JE9k423",
+      "colorFamily": "purple",
+      "photos": [
+        "carousel/vintage-taylormade-fleece-sweatshirt/01.jpg",
+        "carousel/vintage-taylormade-fleece-sweatshirt/02.jpg",
+        "carousel/vintage-taylormade-fleece-sweatshirt/03.jpg"
+      ],
+      "_photosPulled": "2026-12-10"
+    },
+    {
+      "id": "stock-peter-millar-cc-of-virginia-polo",
+      "sku": "TA_GS_127",
+      "file": "peter-millar-cc-of-virginia-polo.jpg",
+      "name": "Peter Millar CC of Virginia Polo",
+      "brand": "Peter Millar",
+      "year": "—",
+      "category": "Shirting",
+      "garment": "polo",
+      "size": "XL",
+      "condition": "Pre-owned",
+      "price": 19.99,
+      "colorway": [
+        "#C4BCA6",
+        "#A39A82",
+        "#5E594A"
+      ],
+      "colorName": "Undyed",
+      "story": "Soft cotton striped shirt with embroidered CCV and Peter Millar branding.",
+      "details": [
+        "Checkout completes with Stripe"
+      ],
+      "measurements": {
+        "Length": "31 in",
+        "Chest": "25 in"
+      },
+      "collection": "basic-stock",
+      "_ingested": "2026-12-10",
+      "_source": "stripe:prod_VmAsaqwZ66xyfl",
+      "description": [
+        "Soft cotton striped shirt with embroidered CCV and Peter Millar branding."
+      ],
+      "_stripe": {
+        "product": "prod_VmAsaqwZ66xyfl",
+        "price": "price_1UlAGYC1bWq01lTKCMan9m8z",
+        "link": "plink_1UlAJIC1bWq01lTK3uTtP6Mr",
+        "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
+        "mode": "live",
+        "minted": "2026-12-10"
+      },
+      "channel": "stripe",
+      "listingUrl": "https://buy.stripe.com/14A4gybuQ3rngAu8VQ9k424",
+      "colorFamily": "navy",
+      "photos": [
+        "carousel/peter-millar-cc-of-virginia-polo/01.jpg",
+        "carousel/peter-millar-cc-of-virginia-polo/02.jpg",
+        "carousel/peter-millar-cc-of-virginia-polo/03.jpg",
+        "carousel/peter-millar-cc-of-virginia-polo/04.jpg",
+        "carousel/peter-millar-cc-of-virginia-polo/05.jpg"
+      ],
+      "_photosPulled": "2026-12-10"
+    },
+    {
+      "id": "stock-vintage-titleist-logo-tee",
+      "sku": "TA_GS_128",
+      "file": "vintage-titleist-logo-tee.jpg",
+      "name": "Vintage Titleist Logo Tee",
+      "brand": "Titleist",
+      "year": "—",
+      "category": "Shirting",
+      "garment": "polo",
+      "size": "XL",
+      "condition": "Pre-owned",
+      "price": 74.99,
+      "colorway": [
+        "#C4BCA6",
+        "#A39A82",
+        "#5E594A"
+      ],
+      "colorName": "Undyed",
+      "story": "Rare Single-Stitch Titleist tee from the 90s. Thick boxy fit with a mock neck. Hard to find this piece in the wild!",
+      "details": [
+        "Checkout completes with Stripe"
+      ],
+      "measurements": {
+        "Length": "29 in",
+        "Chest": "24 in"
+      },
+      "collection": "basic-stock",
+      "_ingested": "2026-12-10",
+      "_source": "stripe:prod_VmAYxznFQdfLE0",
+      "description": [
+        "Rare Single-Stitch Titleist tee from the 90s. Thick boxy fit with a mock neck. Hard to find this piece in the wild!"
+      ],
+      "_stripe": {
+        "product": "prod_VmAYxznFQdfLE0",
+        "price": "price_1UlAGVC1bWq01lTKktuSlKsR",
+        "link": "plink_1UlAJIC1bWq01lTKhPpDk1O0",
+        "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
+        "mode": "live",
+        "minted": "2026-12-10"
+      },
+      "channel": "stripe",
+      "listingUrl": "https://buy.stripe.com/3cI4gy2Yk9PL3NI2xs9k425",
+      "colorFamily": "black",
+      "photos": [
+        "carousel/vintage-titleist-logo-tee/01.jpg",
+        "carousel/vintage-titleist-logo-tee/02.jpg",
+        "carousel/vintage-titleist-logo-tee/03.jpg",
+        "carousel/vintage-titleist-logo-tee/04.jpg"
+      ],
+      "_photosPulled": "2026-12-10"
+    },
+    {
+      "id": "stock-ralph-lauren-ryder-cup-polo",
+      "sku": "TA_GS_129",
+      "file": "ralph-lauren-ryder-cup-polo.jpg",
+      "name": "Ralph Lauren Ryder Cup Polo",
+      "brand": "Ralph Lauren",
+      "year": "—",
+      "category": "Shirting",
+      "garment": "polo",
+      "size": "XXL",
+      "condition": "Pre-owned",
+      "price": 24.99,
+      "colorway": [
+        "#EFE7D6",
+        "#CFC3A8",
+        "#7C7259"
+      ],
+      "colorName": "Cream",
+      "story": "A crispy white offering from Ralph for the 2016 Ryder Cup at Hazeltine. This will be the venue in 2029 as well.",
+      "details": [
+        "Checkout completes with Stripe"
+      ],
+      "measurements": {
+        "Length": "32 in",
+        "Chest": "27 in"
+      },
+      "collection": "basic-stock",
+      "_ingested": "2026-12-10",
+      "_source": "stripe:prod_VmANM7X1XvyceA",
+      "description": [
+        "A crispy white offering from Ralph for the 2016 Ryder Cup at Hazeltine. This will be the venue in 2029 as well."
+      ],
+      "_stripe": {
+        "product": "prod_VmANM7X1XvyceA",
+        "price": "price_1UlAGRC1bWq01lTKAgHSfyyk",
+        "link": "plink_1UlAJIC1bWq01lTKCi0F3CTl",
+        "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
+        "mode": "live",
+        "minted": "2026-12-10"
+      },
+      "channel": "stripe",
+      "listingUrl": "https://buy.stripe.com/00waEWfL67HD83Ydc69k426",
+      "photos": [
+        "carousel/ralph-lauren-ryder-cup-polo/01.jpg",
+        "carousel/ralph-lauren-ryder-cup-polo/02.jpg",
+        "carousel/ralph-lauren-ryder-cup-polo/03.jpg"
+      ],
+      "_photosPulled": "2026-12-10"
     }
   ],
   "_inPerson": {
