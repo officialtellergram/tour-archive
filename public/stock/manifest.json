@@ -5943,10 +5943,9 @@
         "link": "plink_1UidJuC1bWq01lTK1QTSNbKU",
         "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
         "mode": "live",
-        "minted": "2026-12-03"
+        "minted": "2026-12-03",
+        "soldSession": "cs_live_b01Pw21nmk7MuWa7pUZwwCBeWlM0GFtfwxLbrBYvlwDN7O7WTdde0M2Sd3"
       },
-      "channel": "stripe",
-      "listingUrl": "https://buy.stripe.com/9B600ifL6aTP1FA6NI9k41X",
       "photos": [
         "carousel/rlx-pinehurst-polo/01.jpg",
         "carousel/rlx-pinehurst-polo/02.jpg",
@@ -5960,9 +5959,12 @@
         "sku": "TA_GS_120",
         "price": 40.99,
         "listedAt": "2026-12-03",
-        "pictures": "sq1"
+        "pictures": "sq1",
+        "endedAt": "2026-12-10"
       },
-      "_ebayUrl": "https://www.ebay.com/itm/377700582519"
+      "_ebayUrl": "https://www.ebay.com/itm/377700582519",
+      "sold": true,
+      "_saleNotified": "2026-12-10"
     },
     {
       "id": "stock-sunfaded-callaway-polo",
