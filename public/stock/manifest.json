@@ -6252,10 +6252,9 @@
         "link": "plink_1UlAJHC1bWq01lTK44z5gsyu",
         "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
         "mode": "live",
-        "minted": "2026-12-10"
+        "minted": "2026-12-10",
+        "soldSession": "cs_live_bgR9NMIIA9YVnu3xLQbxyglZIDJRIVuZq1U4BmsdyMrKkoocHKmHLUozey"
       },
-      "channel": "stripe",
-      "listingUrl": "https://buy.stripe.com/3cI4gycyU2njckefke9k422",
       "colorFamily": "black",
       "photos": [
         "carousel/vintage-callaway-tartan-top/01.jpg",
@@ -6265,7 +6264,9 @@
         "carousel/vintage-callaway-tartan-top/05.jpg",
         "carousel/vintage-callaway-tartan-top/06.jpg"
       ],
-      "_photosPulled": "2026-12-10"
+      "_photosPulled": "2026-12-10",
+      "sold": true,
+      "_saleNotified": "2026-12-10"
     },
     {
       "id": "stock-vintage-taylormade-fleece-sweatshirt",
