@@ -5308,10 +5308,9 @@
         "link": "plink_1UdYXkC1bWq01lTKU0swKz1u",
         "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
         "mode": "live",
-        "minted": "2026-11-19"
+        "minted": "2026-11-19",
+        "soldSession": "cs_live_bgSZQUUIiIil4U3tSzi7C3rm2dEIpILJhtp17VXQ5UbQgGvqdVXLzHBrdO"
       },
-      "channel": "stripe",
-      "listingUrl": "https://buy.stripe.com/9B6aEWaqMge9ac62xs9k41J",
       "photos": [
         "carousel/sun-faded-sea-island-crewneck/01.jpg",
         "carousel/sun-faded-sea-island-crewneck/02.jpg",
@@ -5325,9 +5324,12 @@
         "sku": "TA_GS_64",
         "price": 35.99,
         "listedAt": "2026-11-19",
-        "pictures": "sq1"
+        "pictures": "sq1",
+        "endedAt": "2026-12-13"
       },
-      "_ebayUrl": "https://www.ebay.com/itm/377659412373"
+      "_ebayUrl": "https://www.ebay.com/itm/377659412373",
+      "sold": true,
+      "_saleNotified": "2026-12-13"
     },
     {
       "id": "stock-pro-style-ashworth-polo",
@@ -5714,10 +5716,9 @@
         "link": "plink_1UfhvWC1bWq01lTKOyrJ2dVW",
         "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
         "mode": "live",
-        "minted": "2026-11-25"
+        "minted": "2026-11-25",
+        "soldSession": "cs_live_bgSZQUUIiIil4U3tSzi7C3rm2dEIpILJhtp17VXQ5UbQgGvqdVXLzHBrdO"
       },
-      "channel": "stripe",
-      "listingUrl": "https://buy.stripe.com/00wdR89mI2njfwq4FA9k41Q",
       "photos": [
         "carousel/peter-millar-bob-o-link-pullover/01.jpg",
         "carousel/peter-millar-bob-o-link-pullover/02.jpg",
@@ -5732,9 +5733,12 @@
         "sku": "TA_GS_118",
         "price": 52.99,
         "listedAt": "2026-11-28",
-        "pictures": "sq1"
+        "pictures": "sq1",
+        "endedAt": "2026-12-13"
       },
-      "_ebayUrl": "https://www.ebay.com/itm/377685242375"
+      "_ebayUrl": "https://www.ebay.com/itm/377685242375",
+      "sold": true,
+      "_saleNotified": "2026-12-13"
     },
     {
       "id": "stock-japan-exclusive-titleist-cashmere",
