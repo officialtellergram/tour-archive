@@ -708,7 +708,7 @@ export function mountPlate(outlet) {
       cap.querySelector('[data-plate-name]').textContent = img.dataset.name || '';
       cap.querySelector('[data-plate-brand]').textContent = img.dataset.brand || '';
       cap.querySelector('[data-plate-price]').textContent = img.dataset.price || '';
-      cap.setAttribute('href', `/item/${img.dataset.item}`);
+      if (img.dataset.item) cap.setAttribute('href', `/item/${img.dataset.item}`);
       if (!reduced) { cap.classList.remove('is-swap'); void cap.offsetWidth; cap.classList.add('is-swap'); }
     }
     if (num) num.textContent = `No. ${pad(next + 1)} / ${pad(slides.length)}`;

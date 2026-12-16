@@ -983,42 +983,98 @@ h3.display {
   max-width: 88vw;
   line-height: 1.6;
 }
-/* variant b: the house lockup stays, the highlight is one italic line under it */
-.hero--theme-b .plate-lock {
-  gap: clamp(10px, 2vh, 20px);
-  padding-bottom: 16vh;
+/* KIAWAH OPTIONS (16 Dec 2026, mock switch ?hero=1|2|3)
+   1 course: Karen's course photographs rotate under a lighter wash, the
+     title art centred under the signature (the Presidents Cup order).
+   2 editorial: the C layout ranged left over a brass-on-navy halftone of
+     the clubhouse across the marsh.
+   3 split: a navy panel carries the title and a drawing of dune, grass and
+     wind; the photographs rotate in the right half. */
+/* `.hero h1` caps headings at 15ch; the title art's heading carries its own width */
+.hero--theme h1.plate-lockup--theme { max-width: none; }
+.hero--theme-1 .hero-bg::before,
+.hero--theme-3 .hero-bg::before { opacity: 0.1; }
+.hero--theme-1 .hero-slide,
+.hero--theme-3 .hero-slide { filter: saturate(0.92) contrast(1.03); object-position: 50% 60%; }
+.hero--theme-1 .hero-bg::after {
+  background:
+    linear-gradient(180deg, rgba(16, 30, 56, 0.5) 0%, rgba(16, 30, 56, 0.22) 45%, rgba(16, 30, 56, 0.78) 100%),
+    radial-gradient(55% 45% at 50% 50%, rgba(16, 30, 56, 0.4), rgba(16, 30, 56, 0) 100%);
 }
-.hero--theme-b .plate-mark {
-  width: min(22vh, 170px);
-}
-.plate-title--line {
-  font-size: clamp(30px, 4.2vw, 56px);
-}
-.plate-title--line i {
-  color: var(--parchment);
-}
-/* variant c: editorial — everything ranged left, the lede set in italic */
-.hero--theme-c .plate-lock {
+.hero--theme-3 .hero-bg::after { background: linear-gradient(180deg, rgba(16, 30, 56, 0.25) 0%, rgba(16, 30, 56, 0) 40%, rgba(16, 30, 56, 0.6) 100%); }
+.hero--theme-1 .plate-lock { gap: clamp(10px, 1.8vh, 18px); padding-bottom: 14vh; }
+.hero--theme-1 .plate-lockup--theme { width: min(88vw, 780px); }
+.hero--theme-1 .plate-mark.plate-mark--sm { width: min(11vh, 92px); }
+.hero--theme-1 .plate-title-art { width: 100%; filter: drop-shadow(0 6px 24px rgba(6, 10, 22, 0.55)); }
+
+.hero--theme-2 .hero-slide--halftone { object-fit: cover; opacity: 0.9; animation: kiawahDrift 40s ease-in-out infinite alternate; }
+.hero--theme-2 .hero-bg::before { opacity: 0; }
+.hero--theme-2 .hero-slide--halftone { filter: none; }
+.hero--theme-2 .hero-bg::after { background: linear-gradient(90deg, rgba(16, 30, 56, 0.85) 0%, rgba(16, 30, 56, 0.45) 55%, rgba(16, 30, 56, 0.15) 100%); }
+.hero--theme-2 .plate-lock {
   justify-items: start;
   text-align: left;
   gap: clamp(10px, 1.6vh, 16px);
-  padding: 0 var(--gutter) 26vh;
+  padding: 0 var(--gutter) 22vh;
 }
-.hero--theme-c .plate-eyebrow,
-.hero--theme-c .plate-title {
-  text-align: left;
+.hero--theme-2 .plate-eyebrow { text-align: left; text-indent: 0; }
+.hero--theme-2 .plate-cta { justify-content: flex-start; }
+.hero--theme-2 .plate-mark.plate-mark--sm { width: 72px; margin: 0 0 1vh; }
+.hero--theme-2 .plate-lockup--theme { width: min(88vw, 660px); justify-items: start; }
+.hero--theme-2 .plate-foot .plate-cap { display: none; }
+.hero--theme-2 .plate-title-art { width: 100%; margin-left: -12px; filter: drop-shadow(0 6px 22px rgba(6, 10, 22, 0.6)); }
+@keyframes kiawahDrift {
+  from { transform: scale(1.04) translate(0, 0); }
+  to { transform: scale(1.1) translate(-1.5%, -1%); }
+}
+
+.hero--theme-3 .hero-bg { left: 46%; }
+.hero--theme-3 .plate-lock {
   justify-items: start;
-  text-indent: 0;
+  text-align: left;
+  padding: 0 var(--gutter) 16vh;
+  width: 46%;
+  max-width: none;
+  margin: 0;
 }
-.hero--theme-c .plate-title {
-  font-size: clamp(52px, 8.5vw, 130px);
+.hero--theme-3::before {
+  content: '';
+  position: absolute;
+  inset: 0 54% 0 0;
+  background: var(--navy);
+  z-index: 0;
 }
-.hero--theme-c .plate-cta {
-  justify-content: flex-start;
+.kiawah-panel { display: grid; gap: clamp(8px, 1.4vh, 14px); justify-items: start; }
+.hero--theme-3 .plate-eyebrow { text-align: left; text-indent: 0; }
+.hero--theme-3 .plate-cta { justify-content: flex-start; }
+.hero--theme-3 .plate-mark.plate-mark--sm { width: 64px; margin: 0; }
+.hero--theme-3 .plate-lockup--theme { width: min(40vw, 600px); justify-items: start; }
+.hero--theme-3 .plate-foot .plate-cap { display: none; }
+.hero--theme-3 .plate-title-art { width: 100%; margin-left: -10px; }
+.kiawah-art { width: min(40vw, 520px); height: auto; color: var(--brass-soft); opacity: 0.85; }
+.kiawah-wind path { stroke-dasharray: 220 420; animation: kiawahWind 9s cubic-bezier(0.45, 0, 0.55, 1) infinite; }
+.kiawah-wind path:nth-child(2) { animation-duration: 11s; animation-delay: -4s; opacity: 0.7; }
+.kiawah-wind path:nth-child(3) { animation-duration: 13s; animation-delay: -7s; opacity: 0.5; }
+@keyframes kiawahWind { from { stroke-dashoffset: 640; } to { stroke-dashoffset: 0; } }
+.kiawah-stamp {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 11px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--brass-soft);
 }
-.hero--theme-c .plate-mark.plate-mark--sm {
-  width: 72px;
-  margin: 0 0 1vh;
+@media (max-width: 760px) {
+  .hero--theme-3::before { inset: 0 0 48% 0; }
+  .hero--theme-3 .hero-bg { left: 0; top: 52%; }
+  .hero--theme-3 .plate-lock { width: auto; padding: 0 var(--gutter); align-content: start; padding-top: calc(var(--header-h) + 2vh); }
+  .hero--theme-3 .plate-lockup--theme { width: 86vw; }
+  .kiawah-art { display: none; }
+  .hero--theme-2 .plate-lock { padding-bottom: 18vh; }
+  .hero--theme-2 .plate-lockup--theme, .hero--theme-1 .plate-lockup--theme { width: 90vw; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero--theme-2 .hero-slide--halftone, .kiawah-wind path { animation: none; }
 }
 .plate-lede {
   margin: 0;

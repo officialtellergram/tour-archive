@@ -236,7 +236,48 @@ export function home() {
   const variant =
     (typeof process !== 'undefined' && process.env && process.env.TA_HERO_VARIANT) ||
     (typeof location !== 'undefined' && new URLSearchParams(location.search).get('hero')) ||
-    'a';
+    '2';
+  /* Course photographs (Karen's own, 16 Dec 2026) stand in for the pieces
+     behind variants 1 and 3; variant 2 sets one halftone plate. */
+  const K = 'brand/kiawah/';
+  const course = [
+    ['course-clubhouse.webp', 'The clubhouse across the marsh'],
+    ['course-sun.webp', 'Morning over the fairway'],
+    ['course-marsh.webp', 'The marsh, late light'],
+    ['course-fairway.webp', 'The waste bunkers'],
+    ['course-flag.webp', 'The yellow flag'],
+  ];
+  const courseSlide = ([file, name], i) => {
+    const src = `${BASE_URL}${K}${file}?v=1`;
+    const data = ` data-name="${escapeHtml(name)}" data-brand="The Ocean Course" data-price=""`;
+    return i === 0
+      ? `<img class="hero-slide is-on" src="${src}" alt="" aria-hidden="true"${data} fetchpriority="high" decoding="async" />`
+      : `<img class="hero-slide" data-src="${src}" alt="" aria-hidden="true"${data} decoding="async" />`;
+  };
+  const halftoneSlide = `<img class="hero-slide is-on hero-slide--halftone" src="${BASE_URL}${K}halftone-night.webp?v=1" alt="" aria-hidden="true" data-name="The Ocean Course" data-brand="Kiawah Island" data-price="" fetchpriority="high" decoding="async" />`;
+  /* Variant 3's drawing: dunes, spartina and the wind off the Atlantic, the
+     one thing every account of the Ocean Course mentions. Original line work;
+     the wind lines drift (motion.css respects reduced motion). */
+  const windArt = `
+      <svg class="kiawah-art" viewBox="0 0 600 260" aria-hidden="true" focusable="false">
+        <g class="kiawah-wind" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
+          <path d="M20 40 C120 30 200 52 300 40 S470 30 580 44" />
+          <path d="M60 70 C150 62 230 80 330 70 S500 58 560 72" />
+          <path d="M0 98 C90 92 180 108 270 98 S430 88 600 100" />
+        </g>
+        <path class="kiawah-dune" d="M0 200 C80 168 150 176 220 186 S360 150 440 166 S560 184 600 172" fill="none" stroke="currentColor" stroke-width="1.6" />
+        <g class="kiawah-grass" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round">
+          ${Array.from({ length: 34 }, (_, i) => {
+            const x = 12 + i * 17.4;
+            const base = 200 - Math.sin(i * 0.55) * 14 - (i % 3) * 3;
+            const h = 26 + ((i * 37) % 23);
+            const lean = 6 + ((i * 13) % 9);
+            return `<path d="M${x.toFixed(1)} ${(base + 30).toFixed(1)} Q${(x + lean / 2).toFixed(1)} ${(base + 10).toFixed(1)} ${(x + lean).toFixed(1)} ${(base + 30 - h).toFixed(1)}" />`;
+          }).join('')}
+        </g>
+        <line x1="0" y1="236" x2="600" y2="236" stroke="currentColor" stroke-width="0.8" opacity=".5" />
+      </svg>
+      <p class="kiawah-stamp" data-hero-cta>Pete Dye · 1991 · On the Atlantic</p>`;
   const titleLines = `<span class="plate-title" data-hero-cta><span>${escapeHtml(theme?.heroLines?.[0] || theme?.name || '')}</span><i>${escapeHtml(theme?.heroLines?.[1] || '')}</i></span>`;
   const titleArt = theme?.heroImage
     ? `<img class="plate-title-art" src="${BASE_URL}${theme.heroImage}" alt="${escapeHtml(theme.heroImageAlt || theme.name)}"${sizeAttrs(theme.heroImage.split('?')[0])} decoding="async" data-hero-cta />`
@@ -248,33 +289,46 @@ export function home() {
         ${mark()}
         <span class="plate-word" data-hero-cta>Archive</span>
       </h1>`
-    : variant === 'b'
+    : variant === '1'
     ? `
-      <h1 class="plate-lockup">
-        <span class="plate-word" data-hero-cta>Tour</span>
-        ${mark()}
-        <span class="plate-word" data-hero-cta>Archive</span>
-      </h1>
-      <p class="eyebrow plate-eyebrow" data-hero-cta>${escapeHtml(theme.drop)}</p>
-      <span class="plate-title plate-title--line" data-hero-cta><i>${escapeHtml(theme.name)}</i></span>`
-    : variant === 'c'
+      ${mark('plate-mark--sm')}
+      <h1 class="plate-lockup plate-lockup--theme">${titleArt}</h1>
+      <p class="eyebrow plate-eyebrow" data-hero-cta>${escapeHtml(theme.drop)} · ${escapeHtml(theme.place)}</p>`
+    : variant === '3'
     ? `
+      <div class="kiawah-panel">
+        ${mark('plate-mark--sm')}
+        <p class="eyebrow plate-eyebrow" data-hero-cta>${escapeHtml(theme.drop)}</p>
+        <h1 class="plate-lockup plate-lockup--theme">${titleArt}</h1>
+        ${windArt}
+      </div>`
+    : `
       ${mark('plate-mark--sm')}
       <p class="eyebrow plate-eyebrow" data-hero-cta>${escapeHtml(theme.drop)} · ${escapeHtml(theme.place)}</p>
       <h1 class="plate-lockup plate-lockup--theme">${titleArt}</h1>
-      <p class="plate-lede" data-hero-cta>${escapeHtml(theme.heroLine)}</p>`
-    : `
-      <p class="eyebrow plate-eyebrow" data-hero-cta>${escapeHtml(theme.drop)} · ${escapeHtml(theme.place)}</p>
-      <h1 class="plate-lockup plate-lockup--theme">
-        ${titleArt}
-        ${theme.heroSub ? `<span class="plate-sub" data-hero-cta>${escapeHtml(theme.heroSub)}</span>` : ''}
-        ${mark('plate-mark--sm')}
-      </h1>`;
+      <p class="plate-lede" data-hero-cta>${escapeHtml(theme.heroLine)}</p>`;
+  const backdrop = !theme
+    ? plates.map(slide).join('')
+    : variant === '2'
+    ? halftoneSlide
+    : course.map(courseSlide).join('');
+  const footSlides = theme ? (variant === '2' ? 1 : course.length) : plates.length;
+  const footCap = theme
+    ? `<a class="plate-cap" data-plate-cap href="/collections/${theme.id}">
+        <span class="eyebrow plate-cap-eyebrow">${escapeHtml(theme.drop)} · ${escapeHtml(theme.name)}</span>
+        <span class="plate-cap-name" data-plate-name>${variant === '2' ? 'The Ocean Course' : escapeHtml(course[0][1])}</span>
+        <span class="plate-cap-meta"><span data-plate-brand>The Ocean Course</span><b data-plate-price></b></span>
+        <span class="plate-cap-view">Shop the pieces</span>
+      </a>`
+    : plates.length
+    ? `<a class="plate-cap" data-plate-cap href="/item/${plates[0].id}">${caption(plates[0])}
+      </a>`
+    : '';
   return `
   <section class="hero hero--plate${theme ? ` hero--theme hero--theme-${variant}` : ''}" data-hero data-plate${theme ? ` data-theme="${theme.id}"` : ''}>
     ${sale ? marquee(tickerWords(), 'marquee--sale marquee--top') : ''}
     <div class="hero-bg" data-hero-backdrop>
-      ${plates.map(slide).join('')}
+      ${backdrop}
     </div>
     <div class="plate-grain" aria-hidden="true"></div>
     <div class="wrap hero-inner plate-lock">
@@ -285,15 +339,18 @@ export function home() {
       </div>
     </div>
     ${
-      plates.length
+      footSlides
         ? `<div class="wrap plate-foot">
-      <a class="plate-cap" data-plate-cap href="/item/${plates[0].id}">${caption(plates[0])}
-      </a>
-      <div class="plate-ctl">
+      ${footCap}
+      ${
+        footSlides > 1
+          ? `<div class="plate-ctl">
         <button type="button" data-plate-prev>Prev</button>
-        <span class="plate-num" data-plate-num>No. 01 / ${String(plates.length).padStart(2, '0')}</span>
+        <span class="plate-num" data-plate-num>No. 01 / ${String(footSlides).padStart(2, '0')}</span>
         <button type="button" data-plate-next>Next</button>
-      </div>
+      </div>`
+          : ''
+      }
     </div>`
         : ''
     }

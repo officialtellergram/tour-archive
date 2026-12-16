@@ -64,6 +64,10 @@ export const collections = [
     drop: 'Highlight No. 01',
     name: 'Kiawah Island',
     heroLines: ['Kiawah', 'Island'],
+    // Title art in the Presidents Cup treatment (Pinyon Script, stroked,
+    // gold, drop shadow), 16 Dec 2026.
+    heroImage: 'brand/kiawah/kiawah-title.webp?v=1',
+    heroImageAlt: 'The Kiawah Island Collection: The Ocean Course',
     heroSub: 'The Ocean Course',
     place: 'Kiawah Island, South Carolina',
     years: '1991 — 2021',
