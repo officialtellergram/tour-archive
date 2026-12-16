@@ -29,9 +29,9 @@ export const events = [
     title: 'The Kiawah Island Highlight',
     venue: 'The Ocean Course',
     city: 'Kiawah Island, South Carolina',
-    // Window ASSUMED: opens the Monday after the 11 Dec drop, runs two
-    // weeks. Karen sets the real dates; nothing shows until `opens`.
-    opens: '2026-12-15',
+    // Opens midnight Eastern into Thu 17 Dec (Karen, 16 Dec 2026). The close
+    // date is still the placeholder two weeks out; Karen to confirm.
+    opens: '2026-12-17T00:00:00-05:00',
     closes: '2026-12-28',
   },
   {
@@ -74,7 +74,9 @@ export const events = [
 ];
 
 const day = 86400000;
-const parse = (d) => new Date(`${d}T12:00:00Z`).getTime();
+/* A bare date means noon UTC; a full timestamp (with its offset) is taken
+   as written, so a window can open at an exact hour (Kiawah: midnight ET). */
+const parse = (d) => (String(d).includes('T') ? Date.parse(d) : new Date(`${d}T12:00:00Z`).getTime());
 
 export const isHighlight = (event) => !!event && event.kind === 'highlight';
 /* A highlight's window IS its dates: it opens and closes, nothing is played. */
@@ -131,8 +133,8 @@ export function daysUntil(event, now = Date.now()) {
 
 /** Human date range: "27 – 30 August 2026". A highlight's range is its window. */
 export function dateRange(event) {
-  const s = new Date(`${event.starts || event.opens}T12:00:00Z`);
-  const e = new Date(`${endsOf(event)}T12:00:00Z`);
+  const s = new Date(parse(event.starts || event.opens));
+  const e = new Date(parse(endsOf(event)));
   const month = (d) => d.toLocaleDateString('en-GB', { month: 'long', timeZone: 'UTC' });
   const sameMonth = month(s) === month(e);
   return sameMonth

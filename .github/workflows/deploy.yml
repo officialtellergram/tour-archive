@@ -7,6 +7,11 @@ on:
   # 07:20 UTC daily — an off-the-hour minute, to avoid the crowd on :00.
   schedule:
     - cron: '20 7 * * *'
+    # ONE-OFF: 05:05 UTC 17 Dec = 12:05am ET, five minutes after the Kiawah
+    # highlight opens, so the prerendered landing carries it too (the browser
+    # already flips at midnight). Remove after the 17th; it would fire again
+    # on 17 Dec 2027.
+    - cron: '5 5 17 12 *'
   workflow_dispatch:
 
 permissions:
