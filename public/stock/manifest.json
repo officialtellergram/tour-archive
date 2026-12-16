@@ -1988,8 +1988,6 @@
       ],
       "measurements": {},
       "collection": "tour-championship-2026",
-      "channel": "stripe",
-      "listingUrl": "https://buy.stripe.com/3cIbJ00Qc7HD3NI6NI9k411",
       "sku": "TA_TC26_03",
       "_ingested": "2026-08-21",
       "_source": "own listing photo, i.ebayimg.com",
@@ -2034,15 +2032,19 @@
         "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
         "mode": "live",
         "minted": "2026-09-11",
-        "repriced": "2026-10-02"
+        "repriced": "2026-10-02",
+        "soldSession": "cs_live_bgC4phRGhYsLz4NnwYsKeoAbqk6VrqV0dwyeRblgnBCVlWszOxZeu0BzKP"
       },
       "_ebay": {
         "itemId": "377555832433",
         "sku": "TA_TC26_03",
         "price": 87.99,
         "listedAt": "2026-10-09",
-        "pictures": "sq1"
-      }
+        "pictures": "sq1",
+        "endedAt": "2026-12-16"
+      },
+      "sold": true,
+      "_saleNotified": "2026-12-16"
     },
     {
       "id": "stock-slazenger-pga-tc-polo",
@@ -5429,17 +5431,18 @@
         "link": "plink_1UfhvUC1bWq01lTKkaqnabHR",
         "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
         "mode": "live",
-        "minted": "2026-11-25"
+        "minted": "2026-11-25",
+        "soldSession": "cs_live_bgC4phRGhYsLz4NnwYsKeoAbqk6VrqV0dwyeRblgnBCVlWszOxZeu0BzKP"
       },
-      "channel": "stripe",
-      "listingUrl": "https://buy.stripe.com/8x29ASfL6fa53NI1to9k41L",
       "photos": [
         "carousel/malbon-landscape-hat/01.jpg",
         "carousel/malbon-landscape-hat/02.jpg",
         "carousel/malbon-landscape-hat/03.jpg"
       ],
       "_photosPulled": "2026-11-25",
-      "colorFamily": "brown"
+      "colorFamily": "brown",
+      "sold": true,
+      "_saleNotified": "2026-12-16"
     },
     {
       "id": "stock-khaki-masters-anorak",
@@ -6311,10 +6314,9 @@
         "link": "plink_1UlAJHC1bWq01lTK0snbFoB0",
         "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
         "mode": "live",
-        "minted": "2026-12-10"
+        "minted": "2026-12-10",
+        "soldSession": "cs_live_bgC4phRGhYsLz4NnwYsKeoAbqk6VrqV0dwyeRblgnBCVlWszOxZeu0BzKP"
       },
-      "channel": "stripe",
-      "listingUrl": "https://buy.stripe.com/6oU6oGgPa9PLgAu5JE9k423",
       "colorFamily": "purple",
       "photos": [
         "carousel/vintage-taylormade-fleece-sweatshirt/01.jpg",
@@ -6327,9 +6329,12 @@
         "sku": "TA_GS_126",
         "price": 145.99,
         "listedAt": "2026-12-10",
-        "pictures": "sq1"
+        "pictures": "sq1",
+        "endedAt": "2026-12-16"
       },
-      "_ebayUrl": "https://www.ebay.com/itm/377721457016"
+      "_ebayUrl": "https://www.ebay.com/itm/377721457016",
+      "sold": true,
+      "_saleNotified": "2026-12-16"
     },
     {
       "id": "stock-peter-millar-cc-of-virginia-polo",
@@ -6429,10 +6434,9 @@
         "link": "plink_1UlAJIC1bWq01lTKhPpDk1O0",
         "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
         "mode": "live",
-        "minted": "2026-12-10"
+        "minted": "2026-12-10",
+        "soldSession": "cs_live_bgC4phRGhYsLz4NnwYsKeoAbqk6VrqV0dwyeRblgnBCVlWszOxZeu0BzKP"
       },
-      "channel": "stripe",
-      "listingUrl": "https://buy.stripe.com/3cI4gy2Yk9PL3NI2xs9k425",
       "colorFamily": "black",
       "photos": [
         "carousel/vintage-titleist-logo-tee/01.jpg",
@@ -6446,9 +6450,12 @@
         "sku": "TA_GS_128",
         "price": 87.99,
         "listedAt": "2026-12-10",
-        "pictures": "sq1"
+        "pictures": "sq1",
+        "endedAt": "2026-12-16"
       },
-      "_ebayUrl": "https://www.ebay.com/itm/377721457155"
+      "_ebayUrl": "https://www.ebay.com/itm/377721457155",
+      "sold": true,
+      "_saleNotified": "2026-12-16"
     },
     {
       "id": "stock-ralph-lauren-ryder-cup-polo",
