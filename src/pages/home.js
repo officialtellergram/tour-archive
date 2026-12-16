@@ -68,7 +68,16 @@ export function home() {
   // Sold pieces STAY on the page, marked — the record of demand is the point.
   // Counts still speak to availability.
   // Newest pieces lead the grid (Karen, 18 Nov 2026), sold ones close it.
-  const stock = soldLast(newestFirst(items()));
+  // Below the latest drop, the rest of the stock runs most expensive first so
+  // the premiere pieces don't sink as each week's drop lands on top
+  // (Karen, 15 Dec 2026).
+  const byDate = soldLast(newestFirst(items()));
+  const latest = byDate.find((i) => !i.sold)?.added || '';
+  const fresh = byDate.filter((i) => !i.sold && latest && i.added === latest);
+  const rest = byDate
+    .filter((i) => !i.sold && !fresh.includes(i))
+    .sort((a, b) => (Number(b.price) || 0) - (Number(a.price) || 0));
+  const stock = [...fresh, ...rest, ...byDate.filter((i) => i.sold)];
   const available = stock.filter(isAvailable);
 
   const ev = featured?.event;
@@ -100,7 +109,7 @@ export function home() {
   <section class="section" id="shop">
     <div class="wrap">
       ${sectionHead({
-        eyebrow: available.length ? `Newest first · ${available.length} piece${available.length === 1 ? '' : 's'} available` : 'The shop',
+        eyebrow: available.length ? `Newest drop, then premiere pieces · ${available.length} piece${available.length === 1 ? '' : 's'} available` : 'The shop',
         title: 'In the shop now',
         link: { href: '/archive', label: 'The full archive' },
       })}
