@@ -254,7 +254,8 @@ export function home() {
       ? `<img class="hero-slide is-on" src="${src}" alt="" aria-hidden="true"${data} fetchpriority="high" decoding="async" />`
       : `<img class="hero-slide" data-src="${src}" alt="" aria-hidden="true"${data} decoding="async" />`;
   };
-  const halftoneSlide = `<img class="hero-slide is-on hero-slide--halftone" src="${BASE_URL}${K}halftone-night.webp?v=1" alt="" aria-hidden="true" data-name="The Ocean Course" data-brand="Kiawah Island" data-price="" fetchpriority="high" decoding="async" />`;
+  const halftoneSlide = `<img class="hero-slide is-on hero-slide--halftone" src="${BASE_URL}${K}halftone-night.webp?v=1" alt="" aria-hidden="true" data-name="The Ocean Course" data-brand="Kiawah Island" data-price="" fetchpriority="high" decoding="async" />
+      <img class="hero-slide hero-slide--halftone" data-src="${BASE_URL}${K}halftone-night-marsh.webp?v=1" alt="" aria-hidden="true" data-name="The Ocean Course" data-brand="Kiawah Island" data-price="" decoding="async" />`;
   /* Variant 3's drawing: dunes, spartina and the wind off the Atlantic, the
      one thing every account of the Ocean Course mentions. Original line work;
      the wind lines drift (motion.css respects reduced motion). */
@@ -312,7 +313,7 @@ export function home() {
     : variant === '2'
     ? halftoneSlide
     : course.map(courseSlide).join('');
-  const footSlides = theme ? (variant === '2' ? 1 : course.length) : plates.length;
+  const footSlides = theme ? (variant === '2' ? 2 : course.length) : plates.length;
   const footCap = theme
     ? `<a class="plate-cap" data-plate-cap href="/collections/${theme.id}">
         <span class="eyebrow plate-cap-eyebrow">${escapeHtml(theme.drop)} · ${escapeHtml(theme.name)}</span>
