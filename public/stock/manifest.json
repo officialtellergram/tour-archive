@@ -6513,6 +6513,270 @@
         "pictures": "sq1"
       },
       "_ebayUrl": "https://www.ebay.com/itm/377721457182"
+    },
+    {
+      "id": "stock-1991-ryder-cup-sweater-kiawah-island",
+      "sku": "TA_KI_01",
+      "file": "1991-ryder-cup-sweater-kiawah-island.jpg",
+      "name": "1991 Ryder Cup Sweater - Kiawah Island",
+      "brand": "Unattributed",
+      "year": "1991",
+      "category": "Knitwear",
+      "garment": "sweater",
+      "size": "XL",
+      "condition": "Pre-owned",
+      "price": 34.99,
+      "colorway": [
+        "#C4BCA6",
+        "#A39A82",
+        "#5E594A"
+      ],
+      "colorName": "Ryder Cup Red",
+      "story": "Vintage knit from \"The War at the Shore\" in '91. Made in USA.",
+      "details": [
+        "Checkout completes with Stripe"
+      ],
+      "measurements": {
+        "Length": "26 in",
+        "Chest": "25 in",
+        "Sleeves": "26 in"
+      },
+      "collection": "kiawah-island",
+      "_ingested": "2026-12-17",
+      "_source": "stripe:prod_VomuHhmAUDNOly",
+      "description": [
+        "Vintage knit from \"The War at the Shore\" in '91. Made in USA."
+      ],
+      "_stripe": {
+        "product": "prod_VomuHhmAUDNOly",
+        "price": "price_1UnhyJC1bWq01lTKaAP7DF4F",
+        "link": "plink_1UnhzmC1bWq01lTKmFE3V4rK",
+        "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
+        "mode": "live",
+        "minted": "2026-12-17"
+      },
+      "channel": "stripe",
+      "listingUrl": "https://buy.stripe.com/aFa9ASgPabXT6ZUfke9k427",
+      "photos": [
+        "carousel/1991-ryder-cup-sweater-kiawah-island/01.jpg",
+        "carousel/1991-ryder-cup-sweater-kiawah-island/02.jpg",
+        "carousel/1991-ryder-cup-sweater-kiawah-island/03.jpg",
+        "carousel/1991-ryder-cup-sweater-kiawah-island/04.jpg",
+        "carousel/1991-ryder-cup-sweater-kiawah-island/05.jpg"
+      ],
+      "_photosPulled": "2026-12-17",
+      "colorFamily": "red"
+    },
+    {
+      "id": "stock-vintage-kiawah-island-fleece-pullover",
+      "sku": "TA_KI_02",
+      "file": "vintage-kiawah-island-fleece-pullover.jpg",
+      "name": "Vintage Kiawah Island Fleece Pullover",
+      "brand": "Unattributed",
+      "year": "—",
+      "category": "Knitwear",
+      "garment": "sweater",
+      "size": "XL",
+      "condition": "Pre-owned",
+      "price": 74.99,
+      "colorway": [
+        "#C4BCA6",
+        "#A39A82",
+        "#5E594A"
+      ],
+      "colorName": "Forest Green",
+      "story": "Patagonia-esque fleece from the 1990s with clean Kiawah Island embroidery on the left chest. Made in the USA.",
+      "details": [
+        "Checkout completes with Stripe"
+      ],
+      "measurements": {
+        "Length": "30 in",
+        "Chest": "25 in",
+        "Sleeves": "25 in"
+      },
+      "collection": "kiawah-island",
+      "_ingested": "2026-12-17",
+      "_source": "stripe:prod_VommDK8rcHuTmV",
+      "description": [
+        "Patagonia-esque fleece from the 1990s with clean Kiawah Island embroidery on the left chest. Made in the USA."
+      ],
+      "_stripe": {
+        "product": "prod_VommDK8rcHuTmV",
+        "price": "price_1UnhyIC1bWq01lTKATH9Hxqn",
+        "link": "plink_1UnhzmC1bWq01lTKX2hmHHM7",
+        "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
+        "mode": "live",
+        "minted": "2026-12-17"
+      },
+      "channel": "stripe",
+      "listingUrl": "https://buy.stripe.com/00w14mdCY7HD3NI1to9k428",
+      "photos": [
+        "carousel/vintage-kiawah-island-fleece-pullover/01.jpg",
+        "carousel/vintage-kiawah-island-fleece-pullover/02.jpg",
+        "carousel/vintage-kiawah-island-fleece-pullover/03.jpg",
+        "carousel/vintage-kiawah-island-fleece-pullover/04.jpg",
+        "carousel/vintage-kiawah-island-fleece-pullover/05.jpg"
+      ],
+      "_photosPulled": "2026-12-17",
+      "colorFamily": "green"
+    },
+    {
+      "id": "stock-vintage-ryder-cup-sweatshirt-kiawah-island",
+      "sku": "TA_KI_03",
+      "file": "vintage-ryder-cup-sweatshirt-kiawah-island.jpg",
+      "name": "Vintage Ryder Cup Sweatshirt - Kiawah Island",
+      "brand": "Unattributed",
+      "year": "—",
+      "category": "Knitwear",
+      "garment": "sweater",
+      "size": "XL",
+      "condition": "Pre-owned",
+      "price": 59.99,
+      "colorway": [
+        "#D9743F",
+        "#B85C2E",
+        "#78391A"
+      ],
+      "colorName": "Burgundy",
+      "story": "Heavy burnt-orange sweatshirt with major events at Kiawah embroidered on the sleeve. This early 2000's SDI garment comes with a ribbed collar and lightly distressed cuffs.",
+      "details": [
+        "Checkout completes with Stripe"
+      ],
+      "measurements": {
+        "Length": "29 in",
+        "Chest": "27 in",
+        "Sleeves": "27 in"
+      },
+      "collection": "kiawah-island",
+      "_ingested": "2026-12-17",
+      "_source": "stripe:prod_VomhjaITKcAawt",
+      "description": [
+        "Heavy burnt-orange sweatshirt with major events at Kiawah embroidered on the sleeve. This early 2000's SDI garment comes with a ribbed collar and lightly distressed cuffs."
+      ],
+      "_stripe": {
+        "product": "prod_VomhjaITKcAawt",
+        "price": "price_1UnhyHC1bWq01lTKZiXVQEQg",
+        "link": "plink_1UnhzmC1bWq01lTKo7iPLPyH",
+        "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
+        "mode": "live",
+        "minted": "2026-12-17"
+      },
+      "channel": "stripe",
+      "listingUrl": "https://buy.stripe.com/fZu5kC56saTPac6ega9k429",
+      "photos": [
+        "carousel/vintage-ryder-cup-sweatshirt-kiawah-island/01.jpg",
+        "carousel/vintage-ryder-cup-sweatshirt-kiawah-island/02.jpg",
+        "carousel/vintage-ryder-cup-sweatshirt-kiawah-island/03.jpg",
+        "carousel/vintage-ryder-cup-sweatshirt-kiawah-island/04.jpg",
+        "carousel/vintage-ryder-cup-sweatshirt-kiawah-island/05.jpg",
+        "carousel/vintage-ryder-cup-sweatshirt-kiawah-island/06.jpg"
+      ],
+      "_photosPulled": "2026-12-17",
+      "colorFamily": "red"
+    },
+    {
+      "id": "stock-peter-millar-kiawah-island-polo",
+      "sku": "TA_KI_04",
+      "file": "peter-millar-kiawah-island-polo.jpg",
+      "name": "Peter Millar Kiawah Island Polo",
+      "brand": "Peter Millar",
+      "year": "—",
+      "category": "Shirting",
+      "garment": "polo",
+      "size": "XL",
+      "condition": "Pre-owned",
+      "price": 49.99,
+      "colorway": [
+        "#6F7F4E",
+        "#55633B",
+        "#333D22"
+      ],
+      "colorName": "Mint Stripe",
+      "story": "Subtle pale green striping on this flowy and comfortable shirt from the Crown. Peter Millar emblem underneath the back collar.",
+      "details": [
+        "Checkout completes with Stripe"
+      ],
+      "measurements": {
+        "Length": "31 in",
+        "Chest": "27 in"
+      },
+      "collection": "kiawah-island",
+      "_ingested": "2026-12-17",
+      "_source": "stripe:prod_VomXj01CSgivOK",
+      "description": [
+        "Subtle pale green striping on this flowy and comfortable shirt from the Crown. Peter Millar emblem underneath the back collar."
+      ],
+      "_stripe": {
+        "product": "prod_VomXj01CSgivOK",
+        "price": "price_1UnhyFC1bWq01lTKnvDi6b9C",
+        "link": "plink_1UnhznC1bWq01lTKWl3BlGVj",
+        "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
+        "mode": "live",
+        "minted": "2026-12-17"
+      },
+      "channel": "stripe",
+      "listingUrl": "https://buy.stripe.com/eVq3cueH2bXT982goi9k42a",
+      "photos": [
+        "carousel/peter-millar-kiawah-island-polo/01.jpg",
+        "carousel/peter-millar-kiawah-island-polo/02.jpg",
+        "carousel/peter-millar-kiawah-island-polo/03.jpg",
+        "carousel/peter-millar-kiawah-island-polo/04.jpg",
+        "carousel/peter-millar-kiawah-island-polo/05.jpg",
+        "carousel/peter-millar-kiawah-island-polo/06.jpg"
+      ],
+      "_photosPulled": "2026-12-17",
+      "colorFamily": "green"
+    },
+    {
+      "id": "stock-kiawah-pga-championship-polo",
+      "sku": "TA_KI_05",
+      "file": "kiawah-pga-championship-polo.jpg",
+      "name": "Kiawah PGA Championship Polo",
+      "brand": "Unattributed",
+      "year": "—",
+      "category": "Shirting",
+      "garment": "polo",
+      "size": "M",
+      "condition": "Pre-owned",
+      "price": 19.99,
+      "colorway": [
+        "#25324F",
+        "#1A2338",
+        "#0E1524"
+      ],
+      "colorName": "Navy",
+      "story": "Sleek navy Greg Norman shirt with a high contrast Ocean Course emblem on the chest.",
+      "details": [
+        "Checkout completes with Stripe"
+      ],
+      "measurements": {
+        "Length": "28 in",
+        "Chest": "21 in"
+      },
+      "collection": "kiawah-island",
+      "_ingested": "2026-12-17",
+      "_source": "stripe:prod_VomNSzIT3R7Gxv",
+      "description": [
+        "Sleek navy Greg Norman shirt with a high contrast Ocean Course emblem on the chest."
+      ],
+      "_stripe": {
+        "product": "prod_VomNSzIT3R7Gxv",
+        "price": "price_1UnhyCC1bWq01lTKi8rGWSQR",
+        "link": "plink_1UnhznC1bWq01lTKBsb3p4nt",
+        "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
+        "mode": "live",
+        "minted": "2026-12-17"
+      },
+      "channel": "stripe",
+      "listingUrl": "https://buy.stripe.com/9B6eVc42o7HDgAuega9k42b",
+      "photos": [
+        "carousel/kiawah-pga-championship-polo/01.jpg",
+        "carousel/kiawah-pga-championship-polo/02.jpg",
+        "carousel/kiawah-pga-championship-polo/03.jpg",
+        "carousel/kiawah-pga-championship-polo/04.jpg"
+      ],
+      "_photosPulled": "2026-12-17",
+      "colorFamily": "navy"
     }
   ],
   "_inPerson": {
