@@ -6838,7 +6838,7 @@
         "#5E594A"
       ],
       "colorName": "Red",
-      "story": "A Polo Golf piece from Rory Mcllroy's 2011 win at the Ocean Course. This was back when Rory was wearing Oakley everything and was looking like the next Tiger.",
+      "story": "A Polo Golf piece from Rory McIlroy's 2012 PGA Championship win at the Ocean Course. This was back when Rory was wearing Oakley everything and was looking like the next Tiger.",
       "details": [
         "Checkout completes with Stripe"
       ],
@@ -6850,7 +6850,7 @@
       "_ingested": "2026-12-18",
       "_source": "stripe:prod_Vpgl0o6ddj5sho",
       "description": [
-        "A Polo Golf piece from Rory Mcllroy's 2011 win at the Ocean Course. This was back when Rory was wearing Oakley everything and was looking like the next Tiger."
+        "A Polo Golf piece from Rory McIlroy's 2012 PGA Championship win at the Ocean Course. This was back when Rory was wearing Oakley everything and was looking like the next Tiger."
       ],
       "_stripe": {
         "product": "prod_Vpgl0o6ddj5sho",
