@@ -4833,16 +4833,16 @@
         "link": "plink_1Ub19yC1bWq01lTKcaBcZlzK",
         "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
         "mode": "live",
-        "minted": "2026-11-12"
+        "minted": "2026-11-12",
+        "soldSession": "cs_live_b006Y9EHfRAhGMhgy1qwYkB2fraQCuI2d5GL0nIjrasIdtatgsvcRwSNVn"
       },
-      "channel": "stripe",
-      "listingUrl": "https://buy.stripe.com/6oU00iaqMge9bgadc69k41B",
       "_ebay": {
         "itemId": "377640397049",
         "sku": "TA_GS_111",
         "price": 35.99,
         "listedAt": "2026-11-12",
-        "pictures": "sq1"
+        "pictures": "sq1",
+        "endedAt": "2026-12-18"
       },
       "_ebayUrl": "https://www.ebay.com/itm/377640397049",
       "photos": [
@@ -4853,7 +4853,9 @@
         "carousel/rlx-dark-camo-q-zip/05.jpg",
         "carousel/rlx-dark-camo-q-zip/06.jpg"
       ],
-      "_photosPulled": "2026-11-12"
+      "_photosPulled": "2026-11-12",
+      "sold": true,
+      "_saleNotified": "2026-12-18"
     },
     {
       "id": "stock-scotty-cameron-x-peter-millar-navy-polo",
