@@ -6819,6 +6819,56 @@
         "pictures": "sq1"
       },
       "_ebayUrl": "https://www.ebay.com/itm/377742140902"
+    },
+    {
+      "id": "stock-ralph-lauren-pga-championship-polo-kiawah-island",
+      "sku": "TA_KI_06",
+      "file": "ralph-lauren-pga-championship-polo-kiawah-island.jpg",
+      "name": "Ralph Lauren PGA Championship Polo - Kiawah Island",
+      "brand": "Ralph Lauren",
+      "year": "—",
+      "category": "Shirting",
+      "garment": "polo",
+      "size": "M",
+      "condition": "Pre-owned",
+      "price": 44.99,
+      "colorway": [
+        "#C4BCA6",
+        "#A39A82",
+        "#5E594A"
+      ],
+      "colorName": "Red",
+      "story": "A Polo Golf piece from Rory Mcllroy's 2011 win at the Ocean Course. This was back when Rory was wearing Oakley everything and was looking like the next Tiger.",
+      "details": [
+        "Checkout completes with Stripe"
+      ],
+      "measurements": {
+        "Length": "30 in",
+        "Chest": "23 in"
+      },
+      "collection": "kiawah-island",
+      "_ingested": "2026-12-18",
+      "_source": "stripe:prod_Vpgl0o6ddj5sho",
+      "description": [
+        "A Polo Golf piece from Rory Mcllroy's 2011 win at the Ocean Course. This was back when Rory was wearing Oakley everything and was looking like the next Tiger."
+      ],
+      "_stripe": {
+        "product": "prod_Vpgl0o6ddj5sho",
+        "price": "price_1Uo1NxC1bWq01lTKb233SfSS",
+        "link": "plink_1Uo1YuC1bWq01lTK0fibZc5O",
+        "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
+        "mode": "live",
+        "minted": "2026-12-18"
+      },
+      "channel": "stripe",
+      "listingUrl": "https://buy.stripe.com/7sY6oG9mI3rn0Bw0pk9k42c",
+      "photos": [
+        "carousel/ralph-lauren-pga-championship-polo-kiawah-island/01.jpg",
+        "carousel/ralph-lauren-pga-championship-polo-kiawah-island/02.jpg",
+        "carousel/ralph-lauren-pga-championship-polo-kiawah-island/03.jpg"
+      ],
+      "_photosPulled": "2026-12-18",
+      "colorFamily": "red"
     }
   ],
   "_inPerson": {
