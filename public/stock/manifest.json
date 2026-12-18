@@ -5538,10 +5538,9 @@
         "link": "plink_1UfhvVC1bWq01lTKVxoO75rz",
         "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
         "mode": "live",
-        "minted": "2026-11-25"
+        "minted": "2026-11-25",
+        "soldSession": "cs_live_b06Fh5Jz8RgBE07pUSxb3DzA4N23n9n56flJgpVxwvuYdMFMF0M79LUBEm"
       },
-      "channel": "stripe",
-      "listingUrl": "https://buy.stripe.com/aFadR89mI6Dzfwq6NI9k41N",
       "photos": [
         "carousel/ralph-lauren-x-scotty-cameron-polo/01.jpg",
         "carousel/ralph-lauren-x-scotty-cameron-polo/02.jpg",
@@ -5557,9 +5556,12 @@
         "sku": "TA_GS_115",
         "price": 87.99,
         "listedAt": "2026-11-25",
-        "pictures": "sq1"
+        "pictures": "sq1",
+        "endedAt": "2026-12-18"
       },
-      "_ebayUrl": "https://www.ebay.com/itm/377676340810"
+      "_ebayUrl": "https://www.ebay.com/itm/377676340810",
+      "sold": true,
+      "_saleNotified": "2026-12-18"
     },
     {
       "id": "stock-abstract-ashworth-art-polo",
