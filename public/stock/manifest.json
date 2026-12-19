@@ -6618,10 +6618,9 @@
         "link": "plink_1UnhzmC1bWq01lTKX2hmHHM7",
         "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
         "mode": "live",
-        "minted": "2026-12-17"
+        "minted": "2026-12-17",
+        "soldSession": "cs_live_bgIqRhQk0UktDx8pvpIncilILHmeCWcG9VhDR0heKe7LBRjjQqSAgAT3Jj"
       },
-      "channel": "stripe",
-      "listingUrl": "https://buy.stripe.com/00w14mdCY7HD3NI1to9k428",
       "photos": [
         "carousel/vintage-kiawah-island-fleece-pullover/01.jpg",
         "carousel/vintage-kiawah-island-fleece-pullover/02.jpg",
@@ -6636,9 +6635,12 @@
         "sku": "TA_KI_02",
         "price": 87.99,
         "listedAt": "2026-12-17",
-        "pictures": "sq1"
+        "pictures": "sq1",
+        "endedAt": "2026-12-19"
       },
-      "_ebayUrl": "https://www.ebay.com/itm/377742140726"
+      "_ebayUrl": "https://www.ebay.com/itm/377742140726",
+      "sold": true,
+      "_saleNotified": "2026-12-19"
     },
     {
       "id": "stock-vintage-ryder-cup-sweatshirt-kiawah-island",
@@ -6742,10 +6744,9 @@
         "link": "plink_1UnhznC1bWq01lTKWl3BlGVj",
         "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
         "mode": "live",
-        "minted": "2026-12-17"
+        "minted": "2026-12-17",
+        "soldSession": "cs_live_bgIqRhQk0UktDx8pvpIncilILHmeCWcG9VhDR0heKe7LBRjjQqSAgAT3Jj"
       },
-      "channel": "stripe",
-      "listingUrl": "https://buy.stripe.com/eVq3cueH2bXT982goi9k42a",
       "photos": [
         "carousel/peter-millar-kiawah-island-polo/01.jpg",
         "carousel/peter-millar-kiawah-island-polo/02.jpg",
@@ -6761,9 +6762,12 @@
         "sku": "TA_KI_04",
         "price": 58.99,
         "listedAt": "2026-12-17",
-        "pictures": "sq1"
+        "pictures": "sq1",
+        "endedAt": "2026-12-19"
       },
-      "_ebayUrl": "https://www.ebay.com/itm/377742140847"
+      "_ebayUrl": "https://www.ebay.com/itm/377742140847",
+      "sold": true,
+      "_saleNotified": "2026-12-19"
     },
     {
       "id": "stock-kiawah-pga-championship-polo",
