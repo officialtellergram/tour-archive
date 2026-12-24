@@ -129,6 +129,11 @@
     "swatch": "#3d4c86",
     "share": 0.85
   },
+  "kjus-kinloch-gc-hoodie.jpg": {
+    "family": "navy",
+    "swatch": "#c3cce5",
+    "share": 0.41
+  },
   "malbon-cartoon-crewneck.jpg": {
     "family": "navy",
     "swatch": "#4a4b66",
@@ -299,6 +304,11 @@
     "swatch": "#70b07c",
     "share": 0.95
   },
+  "rbc-travis-mathew-quarter-zip.jpg": {
+    "family": "navy",
+    "swatch": "#3b4272",
+    "share": 0.9
+  },
   "rlx-dark-camo-q-zip.jpg": {
     "family": "navy",
     "swatch": "#394d83",
@@ -353,6 +363,16 @@
     "family": "red",
     "swatch": "#a73e4d",
     "share": 0.9
+  },
+  "sunday-red-blackout-hoodie.jpg": {
+    "family": "black",
+    "swatch": "#0b0f26",
+    "share": 0.52
+  },
+  "sunday-red-heavyweight-hoodie.jpg": {
+    "family": "navy",
+    "swatch": "#bcc8e5",
+    "share": 0.63
   },
   "sunfaded-callaway-polo.jpg": {
     "family": "navy",
@@ -478,6 +498,11 @@
     "family": "red",
     "swatch": "#8d3044",
     "share": 0.51
+  },
+  "vintage-peter-millar-quarter-zip.jpg": {
+    "family": "grey",
+    "swatch": "#404246",
+    "share": 0.81
   },
   "vintage-presidents-cup-tee-shirt.jpg": {
     "family": "cream",

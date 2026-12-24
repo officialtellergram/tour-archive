@@ -6890,6 +6890,272 @@
         "pictures": "sq1"
       },
       "_ebayUrl": "https://www.ebay.com/itm/377744765209"
+    },
+    {
+      "id": "stock-sunday-red-blackout-hoodie",
+      "sku": "TA_GS_130",
+      "file": "sunday-red-blackout-hoodie.jpg",
+      "name": "Sunday Red Blackout Hoodie",
+      "brand": "Sun Day Red",
+      "year": "—",
+      "category": "Knitwear",
+      "garment": "sweater",
+      "size": "XL",
+      "condition": "Pre-owned",
+      "price": 119.99,
+      "colorway": [
+        "#3A3A36",
+        "#262623",
+        "#141412"
+      ],
+      "colorName": "Black",
+      "story": "Tiger built this with a heavyweight cotton reverse weave fabric, a chain-stitched graphic across the chest and subtle hit of red towards the bottom. This will be a durable, high quality staple in your closet for years to come.",
+      "details": [
+        "Checkout completes with Stripe"
+      ],
+      "measurements": {
+        "Length": "27 in",
+        "Chest": "24 in",
+        "Sleeves": "27 in"
+      },
+      "collection": "basic-stock",
+      "_ingested": "2026-12-24",
+      "_source": "stripe:prod_VrhNDhtFiYsBef",
+      "description": [
+        "Tiger built this with a heavyweight cotton reverse weave fabric, a chain-stitched graphic across the chest and subtle hit of red towards the bottom. This will be a durable, high quality staple in your closet for years to come."
+      ],
+      "_stripe": {
+        "product": "prod_VrhNDhtFiYsBef",
+        "price": "price_1UqDf2C1bWq01lTKxSzDDTNY",
+        "link": "plink_1UqDjxC1bWq01lTKwlOjcexW",
+        "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
+        "mode": "live",
+        "minted": "2026-12-24"
+      },
+      "channel": "stripe",
+      "listingUrl": "https://buy.stripe.com/5kQ28qeH21jffwqb3Y9k42d",
+      "photos": [
+        "carousel/sunday-red-blackout-hoodie/01.jpg",
+        "carousel/sunday-red-blackout-hoodie/02.jpg",
+        "carousel/sunday-red-blackout-hoodie/03.jpg",
+        "carousel/sunday-red-blackout-hoodie/04.jpg",
+        "carousel/sunday-red-blackout-hoodie/05.jpg",
+        "carousel/sunday-red-blackout-hoodie/06.jpg",
+        "carousel/sunday-red-blackout-hoodie/07.jpg"
+      ],
+      "_photosPulled": "2026-12-24",
+      "colorFamily": "black"
+    },
+    {
+      "id": "stock-sunday-red-heavyweight-hoodie",
+      "sku": "TA_GS_131",
+      "file": "sunday-red-heavyweight-hoodie.jpg",
+      "name": "Sunday Red Heavyweight Hoodie",
+      "brand": "Sun Day Red",
+      "year": "—",
+      "category": "Knitwear",
+      "garment": "sweater",
+      "size": "XL",
+      "condition": "Pre-owned",
+      "price": 119.99,
+      "colorway": [
+        "#9AA3A0",
+        "#767E77",
+        "#3F4643"
+      ],
+      "colorName": "Heather Grey",
+      "story": "Tiger built this with a heavyweight cotton reverse weave fabric, a chain-stitched graphic across the chest and subtle hit of red towards the bottom. This will be a durable, high quality staple in your closet for years to come.",
+      "details": [
+        "Checkout completes with Stripe"
+      ],
+      "measurements": {
+        "Length": "27 in",
+        "Chest": "24 in",
+        "Sleeves": "27 in"
+      },
+      "collection": "basic-stock",
+      "_ingested": "2026-12-24",
+      "_source": "stripe:prod_VrhM7oHCdViwEi",
+      "description": [
+        "Tiger built this with a heavyweight cotton reverse weave fabric, a chain-stitched graphic across the chest and subtle hit of red towards the bottom. This will be a durable, high quality staple in your closet for years to come."
+      ],
+      "_stripe": {
+        "product": "prod_VrhM7oHCdViwEi",
+        "price": "price_1UqDeyC1bWq01lTKsgk47uJo",
+        "link": "plink_1UqDjxC1bWq01lTK13CGk3aA",
+        "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
+        "mode": "live",
+        "minted": "2026-12-24"
+      },
+      "channel": "stripe",
+      "listingUrl": "https://buy.stripe.com/3cIeVc42o7HDesmega9k42e",
+      "photos": [
+        "carousel/sunday-red-heavyweight-hoodie/01.jpg",
+        "carousel/sunday-red-heavyweight-hoodie/02.jpg",
+        "carousel/sunday-red-heavyweight-hoodie/03.jpg",
+        "carousel/sunday-red-heavyweight-hoodie/04.jpg",
+        "carousel/sunday-red-heavyweight-hoodie/05.jpg",
+        "carousel/sunday-red-heavyweight-hoodie/06.jpg",
+        "carousel/sunday-red-heavyweight-hoodie/07.jpg"
+      ],
+      "_photosPulled": "2026-12-24",
+      "colorFamily": "grey"
+    },
+    {
+      "id": "stock-kjus-kinloch-gc-hoodie",
+      "sku": "TA_GS_132",
+      "file": "kjus-kinloch-gc-hoodie.jpg",
+      "name": "KJus Kinloch GC Hoodie",
+      "brand": "KJUS",
+      "year": "—",
+      "category": "Knitwear",
+      "garment": "sweater",
+      "size": "XL",
+      "condition": "Pre-owned",
+      "price": 99.99,
+      "colorway": [
+        "#9AA3A0",
+        "#767E77",
+        "#3F4643"
+      ],
+      "colorName": "Light Grey",
+      "story": "A sleek performance piece sporting the crest of the most iconic golf course in Virginia. This garment is incredibly comfortable and great for colder days on the course.",
+      "details": [
+        "Checkout completes with Stripe"
+      ],
+      "measurements": {
+        "Length": "28 in",
+        "Chest": "24 in",
+        "Sleeves": "29 in"
+      },
+      "collection": "basic-stock",
+      "_ingested": "2026-12-24",
+      "_source": "stripe:prod_VrhHOEhNcGryOM",
+      "description": [
+        "A sleek performance piece sporting the crest of the most iconic golf course in Virginia. This garment is incredibly comfortable and great for colder days on the course."
+      ],
+      "_stripe": {
+        "product": "prod_VrhHOEhNcGryOM",
+        "price": "price_1UqDesC1bWq01lTK4Z8cWwjW",
+        "link": "plink_1UqDjxC1bWq01lTKBxPn7zrQ",
+        "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
+        "mode": "live",
+        "minted": "2026-12-24"
+      },
+      "channel": "stripe",
+      "listingUrl": "https://buy.stripe.com/5kQcN4aqM4vrdoi1to9k42f",
+      "photos": [
+        "carousel/kjus-kinloch-gc-hoodie/01.jpg",
+        "carousel/kjus-kinloch-gc-hoodie/02.jpg",
+        "carousel/kjus-kinloch-gc-hoodie/03.jpg",
+        "carousel/kjus-kinloch-gc-hoodie/04.jpg",
+        "carousel/kjus-kinloch-gc-hoodie/05.jpg",
+        "carousel/kjus-kinloch-gc-hoodie/06.jpg"
+      ],
+      "_photosPulled": "2026-12-24",
+      "colorFamily": "grey"
+    },
+    {
+      "id": "stock-rbc-travis-mathew-quarter-zip",
+      "sku": "TA_GS_133",
+      "file": "rbc-travis-mathew-quarter-zip.jpg",
+      "name": "RBC Travis Mathew Quarter Zip",
+      "brand": "TravisMathew",
+      "year": "—",
+      "category": "Knitwear",
+      "garment": "sweater",
+      "size": "L",
+      "condition": "Pre-owned",
+      "price": 29.99,
+      "colorway": [
+        "#25324F",
+        "#1A2338",
+        "#0E1524"
+      ],
+      "colorName": "Navy",
+      "story": "Heavyweight, cold weather quarter zip sporting the iconic RBC crest on the left chest in tonal navy. Despite it's omnipresence on Tour, this emblem is hard to find in the wild.",
+      "details": [
+        "Checkout completes with Stripe"
+      ],
+      "measurements": {
+        "Length": "31 in",
+        "Chest": "24 in",
+        "Sleeves": "27 in"
+      },
+      "collection": "basic-stock",
+      "_ingested": "2026-12-24",
+      "_source": "stripe:prod_VrhD23H6D5tLDR",
+      "description": [
+        "Heavyweight, cold weather quarter zip sporting the iconic RBC crest on the left chest in tonal navy. Despite it's omnipresence on Tour, this emblem is hard to find in the wild."
+      ],
+      "_stripe": {
+        "product": "prod_VrhD23H6D5tLDR",
+        "price": "price_1UqDekC1bWq01lTKVQMtIZvH",
+        "link": "plink_1UqDjyC1bWq01lTK3EkAsLNW",
+        "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
+        "mode": "live",
+        "minted": "2026-12-24"
+      },
+      "channel": "stripe",
+      "listingUrl": "https://buy.stripe.com/dRmbJ0aqM4vrfwqega9k42g",
+      "photos": [
+        "carousel/rbc-travis-mathew-quarter-zip/01.jpg",
+        "carousel/rbc-travis-mathew-quarter-zip/02.jpg",
+        "carousel/rbc-travis-mathew-quarter-zip/03.jpg"
+      ],
+      "_photosPulled": "2026-12-24",
+      "colorFamily": "navy"
+    },
+    {
+      "id": "stock-vintage-peter-millar-quarter-zip",
+      "sku": "TA_GS_134",
+      "file": "vintage-peter-millar-quarter-zip.jpg",
+      "name": "Vintage Peter Millar Quarter Zip",
+      "brand": "Peter Millar",
+      "year": "—",
+      "category": "Knitwear",
+      "garment": "sweater",
+      "size": "M",
+      "condition": "Pre-owned",
+      "price": 44.99,
+      "colorway": [
+        "#6F7F4E",
+        "#55633B",
+        "#333D22"
+      ],
+      "colorName": "Olive",
+      "story": "An older, olive green top from the Crown. Likely from the early 2000s. This garment comes with cotton construction and a peanut butter shade of tan on the collar.",
+      "details": [
+        "Checkout completes with Stripe"
+      ],
+      "measurements": {
+        "Length": "24 in",
+        "Chest": "22 in",
+        "Sleeves": "24 in"
+      },
+      "collection": "basic-stock",
+      "_ingested": "2026-12-24",
+      "_source": "stripe:prod_Vrh6iDwRGXmMR8",
+      "description": [
+        "An older, olive green top from the Crown. Likely from the early 2000s. This garment comes with cotton construction and a peanut butter shade of tan on the collar."
+      ],
+      "_stripe": {
+        "product": "prod_Vrh6iDwRGXmMR8",
+        "price": "price_1UqDeUC1bWq01lTKphK5w8Ma",
+        "link": "plink_1UqDjyC1bWq01lTKLkR7GsLS",
+        "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
+        "mode": "live",
+        "minted": "2026-12-24"
+      },
+      "channel": "stripe",
+      "listingUrl": "https://buy.stripe.com/5kQ6oG9mIbXTac67RM9k42h",
+      "photos": [
+        "carousel/vintage-peter-millar-quarter-zip/01.jpg",
+        "carousel/vintage-peter-millar-quarter-zip/02.jpg",
+        "carousel/vintage-peter-millar-quarter-zip/03.jpg"
+      ],
+      "_photosPulled": "2026-12-24",
+      "colorFamily": "green"
     }
   ],
   "_inPerson": {
