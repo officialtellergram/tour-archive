@@ -6944,7 +6944,14 @@
         "carousel/sunday-red-blackout-hoodie/07.jpg"
       ],
       "_photosPulled": "2026-12-24",
-      "colorFamily": "black"
+      "colorFamily": "black",
+      "_ebay": {
+        "itemId": "377761752645",
+        "sku": "TA_GS_130",
+        "price": 139.99,
+        "listedAt": "2026-12-24"
+      },
+      "_ebayUrl": "https://www.ebay.com/itm/377761752645"
     },
     {
       "id": "stock-sunday-red-heavyweight-hoodie",
@@ -6999,7 +7006,14 @@
         "carousel/sunday-red-heavyweight-hoodie/07.jpg"
       ],
       "_photosPulled": "2026-12-24",
-      "colorFamily": "grey"
+      "colorFamily": "grey",
+      "_ebay": {
+        "itemId": "377761752658",
+        "sku": "TA_GS_131",
+        "price": 139.99,
+        "listedAt": "2026-12-24"
+      },
+      "_ebayUrl": "https://www.ebay.com/itm/377761752658"
     },
     {
       "id": "stock-kjus-kinloch-gc-hoodie",
@@ -7053,7 +7067,14 @@
         "carousel/kjus-kinloch-gc-hoodie/06.jpg"
       ],
       "_photosPulled": "2026-12-24",
-      "colorFamily": "grey"
+      "colorFamily": "grey",
+      "_ebay": {
+        "itemId": "377761752702",
+        "sku": "TA_GS_132",
+        "price": 116.99,
+        "listedAt": "2026-12-24"
+      },
+      "_ebayUrl": "https://www.ebay.com/itm/377761752702"
     },
     {
       "id": "stock-rbc-travis-mathew-quarter-zip",
@@ -7104,7 +7125,14 @@
         "carousel/rbc-travis-mathew-quarter-zip/03.jpg"
       ],
       "_photosPulled": "2026-12-24",
-      "colorFamily": "navy"
+      "colorFamily": "navy",
+      "_ebay": {
+        "itemId": "377761752743",
+        "sku": "TA_GS_133",
+        "price": 35.99,
+        "listedAt": "2026-12-24"
+      },
+      "_ebayUrl": "https://www.ebay.com/itm/377761752743"
     },
     {
       "id": "stock-vintage-peter-millar-quarter-zip",
@@ -7155,7 +7183,14 @@
         "carousel/vintage-peter-millar-quarter-zip/03.jpg"
       ],
       "_photosPulled": "2026-12-24",
-      "colorFamily": "green"
+      "colorFamily": "green",
+      "_ebay": {
+        "itemId": "377761752798",
+        "sku": "TA_GS_134",
+        "price": 52.99,
+        "listedAt": "2026-12-24"
+      },
+      "_ebayUrl": "https://www.ebay.com/itm/377761752798"
     }
   ],
   "_inPerson": {
