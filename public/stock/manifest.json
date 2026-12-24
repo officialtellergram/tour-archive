@@ -6895,7 +6895,7 @@
       "id": "stock-sunday-red-blackout-hoodie",
       "sku": "TA_GS_130",
       "file": "sunday-red-blackout-hoodie.jpg",
-      "name": "Sunday Red Blackout Hoodie",
+      "name": "Sun Day Red Blackout Hoodie",
       "brand": "Sun Day Red",
       "year": "—",
       "category": "Knitwear",
@@ -6950,7 +6950,7 @@
       "id": "stock-sunday-red-heavyweight-hoodie",
       "sku": "TA_GS_131",
       "file": "sunday-red-heavyweight-hoodie.jpg",
-      "name": "Sunday Red Heavyweight Hoodie",
+      "name": "Sun Day Red Heavyweight Hoodie",
       "brand": "Sun Day Red",
       "year": "—",
       "category": "Knitwear",
@@ -7073,7 +7073,7 @@
         "#0E1524"
       ],
       "colorName": "Navy",
-      "story": "Heavyweight, cold weather quarter zip sporting the iconic RBC crest on the left chest in tonal navy. Despite it's omnipresence on Tour, this emblem is hard to find in the wild.",
+      "story": "Heavyweight, cold weather quarter zip sporting the iconic RBC crest on the left chest in tonal navy. Despite its omnipresence on Tour, this emblem is hard to find in the wild.",
       "details": [
         "Checkout completes with Stripe"
       ],
@@ -7086,7 +7086,7 @@
       "_ingested": "2026-12-24",
       "_source": "stripe:prod_VrhD23H6D5tLDR",
       "description": [
-        "Heavyweight, cold weather quarter zip sporting the iconic RBC crest on the left chest in tonal navy. Despite it's omnipresence on Tour, this emblem is hard to find in the wild."
+        "Heavyweight, cold weather quarter zip sporting the iconic RBC crest on the left chest in tonal navy. Despite its omnipresence on Tour, this emblem is hard to find in the wild."
       ],
       "_stripe": {
         "product": "prod_VrhD23H6D5tLDR",
