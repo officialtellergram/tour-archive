@@ -6949,7 +6949,8 @@
         "itemId": "377761752645",
         "sku": "TA_GS_130",
         "price": 139.99,
-        "listedAt": "2026-12-24"
+        "listedAt": "2026-12-24",
+        "pictures": "sq1"
       },
       "_ebayUrl": "https://www.ebay.com/itm/377761752645"
     },
@@ -7011,7 +7012,8 @@
         "itemId": "377761752658",
         "sku": "TA_GS_131",
         "price": 139.99,
-        "listedAt": "2026-12-24"
+        "listedAt": "2026-12-24",
+        "pictures": "sq1"
       },
       "_ebayUrl": "https://www.ebay.com/itm/377761752658"
     },
@@ -7072,7 +7074,8 @@
         "itemId": "377761752702",
         "sku": "TA_GS_132",
         "price": 116.99,
-        "listedAt": "2026-12-24"
+        "listedAt": "2026-12-24",
+        "pictures": "sq1"
       },
       "_ebayUrl": "https://www.ebay.com/itm/377761752702"
     },
@@ -7130,7 +7133,8 @@
         "itemId": "377761752743",
         "sku": "TA_GS_133",
         "price": 35.99,
-        "listedAt": "2026-12-24"
+        "listedAt": "2026-12-24",
+        "pictures": "sq1"
       },
       "_ebayUrl": "https://www.ebay.com/itm/377761752743"
     },
@@ -7188,7 +7192,8 @@
         "itemId": "377761752798",
         "sku": "TA_GS_134",
         "price": 52.99,
-        "listedAt": "2026-12-24"
+        "listedAt": "2026-12-24",
+        "pictures": "sq1"
       },
       "_ebayUrl": "https://www.ebay.com/itm/377761752798"
     }
