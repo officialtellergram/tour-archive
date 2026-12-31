@@ -104,10 +104,20 @@
     "swatch": "#4d476f",
     "share": 0.78
   },
+  "japan-exclusive-titleist-bomber-jacket.jpg": {
+    "family": "black",
+    "swatch": "#141521",
+    "share": 0.47
+  },
   "japan-exclusive-titleist-cashmere.jpg": {
     "family": "navy",
     "swatch": "#383198",
     "share": 0.9
+  },
+  "japan-exclusive-titleist-jacket.jpg": {
+    "family": "black",
+    "swatch": "#14141a",
+    "share": 0.75
   },
   "kapalua-floral-polo.jpg": {
     "family": "brown",
@@ -258,6 +268,11 @@
     "family": "grey",
     "swatch": "#6f6e7d",
     "share": 0.47
+  },
+  "pine-valley-peter-millar-quarter-zip.jpg": {
+    "family": "navy",
+    "swatch": "#2d3f54",
+    "share": 0.77
   },
   "pinehurst-tc-reverse-weave.jpg": {
     "family": "red",
@@ -438,6 +453,16 @@
     "family": "navy",
     "swatch": "#1c3e8d",
     "share": 0.75
+  },
+  "vintage-ashworth-golf-tee.jpg": {
+    "family": "grey",
+    "swatch": "#404142",
+    "share": 0.78
+  },
+  "vintage-callaway-tartan-jacket.jpg": {
+    "family": "black",
+    "swatch": "#13111b",
+    "share": 0.79
   },
   "vintage-callaway-tartan-top.jpg": {
     "family": "black",

@@ -7196,6 +7196,272 @@
         "pictures": "sq1"
       },
       "_ebayUrl": "https://www.ebay.com/itm/377761752798"
+    },
+    {
+      "id": "stock-vintage-callaway-tartan-jacket",
+      "sku": "TA_GS_135",
+      "file": "vintage-callaway-tartan-jacket.jpg",
+      "name": "Vintage Callaway Tartan Jacket",
+      "brand": "Callaway",
+      "year": "—",
+      "category": "Outerwear",
+      "garment": "jacket",
+      "size": "L",
+      "condition": "Pre-owned",
+      "price": 99.99,
+      "colorway": [
+        "#3A3A36",
+        "#262623",
+        "#141412"
+      ],
+      "colorName": "Black",
+      "story": "Overbranded Callaway piece with cotton Tartan print on the collar. Made in Scotland with golf heritage in mind.",
+      "details": [
+        "Checkout completes with Stripe"
+      ],
+      "measurements": {
+        "Length": "29 in",
+        "Chest": "24 in",
+        "Sleeves": "25 in"
+      },
+      "collection": "basic-stock",
+      "_ingested": "2026-12-31",
+      "_source": "stripe:prod_VuNnZbIZ9YP0M7",
+      "description": [
+        "Overbranded Callaway piece with cotton Tartan print on the collar. Made in Scotland with golf heritage in mind."
+      ],
+      "_stripe": {
+        "product": "prod_VuNnZbIZ9YP0M7",
+        "price": "price_1UsmCnC1bWq01lTKZe7v6Zvr",
+        "link": "plink_1UsmDLC1bWq01lTKefIIfcqB",
+        "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
+        "mode": "live",
+        "minted": "2026-12-31"
+      },
+      "channel": "stripe",
+      "listingUrl": "https://buy.stripe.com/aFaaEW2Ykfa5doi3Bw9k42i",
+      "photos": [
+        "carousel/vintage-callaway-tartan-jacket/01.jpg",
+        "carousel/vintage-callaway-tartan-jacket/02.jpg",
+        "carousel/vintage-callaway-tartan-jacket/03.jpg",
+        "carousel/vintage-callaway-tartan-jacket/04.jpg"
+      ],
+      "_photosPulled": "2026-12-31",
+      "colorFamily": "black"
+    },
+    {
+      "id": "stock-vintage-ashworth-golf-tee",
+      "sku": "TA_GS_136",
+      "file": "vintage-ashworth-golf-tee.jpg",
+      "name": "Vintage Ashworth Golf Tee",
+      "brand": "Ashworth",
+      "year": "—",
+      "category": "Shirting",
+      "garment": "polo",
+      "size": "XL",
+      "condition": "Pre-owned",
+      "price": 49.99,
+      "colorway": [
+        "#6F7F4E",
+        "#55633B",
+        "#333D22"
+      ],
+      "colorName": "Faded Green",
+      "story": "Faded green tee from the 1990s featuring large Ashworth branding across the chest. Made in the USA.",
+      "details": [
+        "Checkout completes with Stripe"
+      ],
+      "measurements": {
+        "Length": "29 in",
+        "Chest": "25 in"
+      },
+      "collection": "basic-stock",
+      "_ingested": "2026-12-31",
+      "_source": "stripe:prod_VuNsk38D6se1jQ",
+      "description": [
+        "Faded green tee from the 1990s featuring large Ashworth branding across the chest. Made in the USA."
+      ],
+      "_stripe": {
+        "product": "prod_VuNsk38D6se1jQ",
+        "price": "price_1UsmClC1bWq01lTKtEALaMqe",
+        "link": "plink_1UsmDMC1bWq01lTKGpPTt8ih",
+        "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
+        "mode": "live",
+        "minted": "2026-12-31"
+      },
+      "channel": "stripe",
+      "listingUrl": "https://buy.stripe.com/cNieVccyUd1Xesm3Bw9k42j",
+      "photos": [
+        "carousel/vintage-ashworth-golf-tee/01.jpg",
+        "carousel/vintage-ashworth-golf-tee/02.jpg",
+        "carousel/vintage-ashworth-golf-tee/03.jpg"
+      ],
+      "_photosPulled": "2026-12-31",
+      "colorFamily": "green"
+    },
+    {
+      "id": "stock-japan-exclusive-titleist-bomber-jacket",
+      "sku": "TA_GS_137",
+      "file": "japan-exclusive-titleist-bomber-jacket.jpg",
+      "name": "Japan Exclusive Titleist Bomber Jacket",
+      "brand": "Titleist",
+      "year": "—",
+      "category": "Outerwear",
+      "garment": "jacket",
+      "size": "XL",
+      "condition": "Pre-owned",
+      "price": 399.99,
+      "colorway": [
+        "#3A3A36",
+        "#262623",
+        "#141412"
+      ],
+      "colorName": "Black",
+      "story": "This beautiful vintage piece features embroidered Titleist branding, all over, a Scotty Cameron patch on the sleeve, and a fleece lining. This is a truly rare garment from the Japanese market that would be difficult to find anywhere else.",
+      "details": [
+        "Checkout completes with Stripe"
+      ],
+      "measurements": {
+        "Length": "28 in",
+        "Chest": "28 in",
+        "Sleeves": "26 in"
+      },
+      "collection": "basic-stock",
+      "_ingested": "2026-12-31",
+      "_source": "stripe:prod_VuO1iY3JBmbVCh",
+      "description": [
+        "This beautiful vintage piece features embroidered Titleist branding, all over, a Scotty Cameron patch on the sleeve, and a fleece lining. This is a truly rare garment from the Japanese market that would be difficult to find anywhere else."
+      ],
+      "_stripe": {
+        "product": "prod_VuO1iY3JBmbVCh",
+        "price": "price_1UsmCjC1bWq01lTKvZw5uBqj",
+        "link": "plink_1UsmDMC1bWq01lTKDV5se544",
+        "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
+        "mode": "live",
+        "minted": "2026-12-31"
+      },
+      "channel": "stripe",
+      "listingUrl": "https://buy.stripe.com/14AdR8aqMaTP6ZU0pk9k42k",
+      "photos": [
+        "carousel/japan-exclusive-titleist-bomber-jacket/01.jpg",
+        "carousel/japan-exclusive-titleist-bomber-jacket/02.jpg",
+        "carousel/japan-exclusive-titleist-bomber-jacket/03.jpg",
+        "carousel/japan-exclusive-titleist-bomber-jacket/04.jpg",
+        "carousel/japan-exclusive-titleist-bomber-jacket/05.jpg",
+        "carousel/japan-exclusive-titleist-bomber-jacket/06.jpg",
+        "carousel/japan-exclusive-titleist-bomber-jacket/07.jpg",
+        "carousel/japan-exclusive-titleist-bomber-jacket/08.jpg"
+      ],
+      "_photosPulled": "2026-12-31",
+      "colorFamily": "black"
+    },
+    {
+      "id": "stock-pine-valley-peter-millar-quarter-zip",
+      "sku": "TA_GS_138",
+      "file": "pine-valley-peter-millar-quarter-zip.jpg",
+      "name": "Pine Valley Peter Millar Quarter Zip",
+      "brand": "Peter Millar",
+      "year": "—",
+      "category": "Knitwear",
+      "garment": "sweater",
+      "size": "XL",
+      "condition": "Pre-owned",
+      "price": 124.99,
+      "colorway": [
+        "#2F4A34",
+        "#1F3324",
+        "#132015"
+      ],
+      "colorName": "Pine Green",
+      "story": "Incredibly soft garment from the Crown featuring a patch from one of the best courses in the world. The evergreen shade makes this perfect for layering with a variety of colours.",
+      "details": [
+        "Checkout completes with Stripe"
+      ],
+      "measurements": {
+        "Length": "27.5 in",
+        "Chest": "24 in",
+        "Sleeves": "29 in"
+      },
+      "collection": "basic-stock",
+      "_ingested": "2026-12-31",
+      "_source": "stripe:prod_VuO8T1m3u4nqdK",
+      "description": [
+        "Incredibly soft garment from the Crown featuring a patch from one of the best courses in the world. The evergreen shade makes this perfect for layering with a variety of colours."
+      ],
+      "_stripe": {
+        "product": "prod_VuO8T1m3u4nqdK",
+        "price": "price_1UsmCiC1bWq01lTKXUFP0CfD",
+        "link": "plink_1UsmDMC1bWq01lTKftBrPkyK",
+        "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
+        "mode": "live",
+        "minted": "2026-12-31"
+      },
+      "channel": "stripe",
+      "listingUrl": "https://buy.stripe.com/7sY9AS42o6Dzfwqfke9k42l",
+      "photos": [
+        "carousel/pine-valley-peter-millar-quarter-zip/01.jpg",
+        "carousel/pine-valley-peter-millar-quarter-zip/02.jpg",
+        "carousel/pine-valley-peter-millar-quarter-zip/03.jpg",
+        "carousel/pine-valley-peter-millar-quarter-zip/04.jpg",
+        "carousel/pine-valley-peter-millar-quarter-zip/05.jpg"
+      ],
+      "_photosPulled": "2026-12-31",
+      "colorFamily": "green"
+    },
+    {
+      "id": "stock-japan-exclusive-titleist-jacket",
+      "sku": "TA_GS_139",
+      "file": "japan-exclusive-titleist-jacket.jpg",
+      "name": "Japan Exclusive Titleist Jacket",
+      "brand": "Titleist",
+      "year": "—",
+      "category": "Outerwear",
+      "garment": "jacket",
+      "size": "L",
+      "condition": "Pre-owned",
+      "price": 174.99,
+      "colorway": [
+        "#3A3A36",
+        "#262623",
+        "#141412"
+      ],
+      "colorName": "Black",
+      "story": "Nicely faded coach jacket with the iconic script printed across the back and the left chest. Not only is this jacket vintage but it comes straight from Japan.",
+      "details": [
+        "Checkout completes with Stripe"
+      ],
+      "measurements": {
+        "Length": "27 in",
+        "Chest": "26 in",
+        "Sleeves": "24 in"
+      },
+      "collection": "basic-stock",
+      "_ingested": "2026-12-31",
+      "_source": "stripe:prod_VuOGpa0SXI8fBy",
+      "description": [
+        "Nicely faded coach jacket with the iconic script printed across the back and the left chest. Not only is this jacket vintage but it comes straight from Japan."
+      ],
+      "_stripe": {
+        "product": "prod_VuOGpa0SXI8fBy",
+        "price": "price_1UsmChC1bWq01lTKem3cEjxQ",
+        "link": "plink_1UsmDNC1bWq01lTKthDDhrRb",
+        "shippingRate": "shr_1UEIXYC1bWq01lTKyuUCUtDO",
+        "mode": "live",
+        "minted": "2026-12-31"
+      },
+      "channel": "stripe",
+      "listingUrl": "https://buy.stripe.com/4gM8wO2Yk4vr6ZUega9k42m",
+      "photos": [
+        "carousel/japan-exclusive-titleist-jacket/01.jpg",
+        "carousel/japan-exclusive-titleist-jacket/02.jpg",
+        "carousel/japan-exclusive-titleist-jacket/03.jpg",
+        "carousel/japan-exclusive-titleist-jacket/04.jpg",
+        "carousel/japan-exclusive-titleist-jacket/05.jpg",
+        "carousel/japan-exclusive-titleist-jacket/06.jpg",
+        "carousel/japan-exclusive-titleist-jacket/07.jpg"
+      ],
+      "_photosPulled": "2026-12-31",
+      "colorFamily": "black"
     }
   ],
   "_inPerson": {
