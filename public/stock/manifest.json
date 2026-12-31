@@ -7302,7 +7302,8 @@
         "itemId": "377781058869",
         "sku": "TA_GS_136",
         "price": 58.99,
-        "listedAt": "2026-12-31"
+        "listedAt": "2026-12-31",
+        "pictures": "sq1"
       },
       "_ebayUrl": "https://www.ebay.com/itm/377781058869"
     },
@@ -7418,7 +7419,8 @@
         "itemId": "377781059136",
         "sku": "TA_GS_138",
         "price": 145.99,
-        "listedAt": "2026-12-31"
+        "listedAt": "2026-12-31",
+        "pictures": "sq1"
       },
       "_ebayUrl": "https://www.ebay.com/itm/377781059136"
     },
