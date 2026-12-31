@@ -7317,7 +7317,7 @@
         "#141412"
       ],
       "colorName": "Black",
-      "story": "This beautiful vintage piece features embroidered Titleist branding, all over, a Scotty Cameron patch on the sleeve, and a fleece lining. This is a truly rare garment from the Japanese market that would be difficult to find anywhere else.",
+      "story": "This beautiful vintage piece features embroidered Titleist branding all over, a Scotty Cameron patch on the sleeve, and a fleece lining. This is a truly rare garment from the Japanese market that would be difficult to find anywhere else.",
       "details": [
         "Checkout completes with Stripe"
       ],
@@ -7330,7 +7330,7 @@
       "_ingested": "2026-12-31",
       "_source": "stripe:prod_VuO1iY3JBmbVCh",
       "description": [
-        "This beautiful vintage piece features embroidered Titleist branding, all over, a Scotty Cameron patch on the sleeve, and a fleece lining. This is a truly rare garment from the Japanese market that would be difficult to find anywhere else."
+        "This beautiful vintage piece features embroidered Titleist branding all over, a Scotty Cameron patch on the sleeve, and a fleece lining. This is a truly rare garment from the Japanese market that would be difficult to find anywhere else."
       ],
       "_stripe": {
         "product": "prod_VuO1iY3JBmbVCh",
